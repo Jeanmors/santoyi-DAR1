@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:31 PM PT (call): Luis thinks "lo-fi warp knob" sounds cheesy as a label. Warping should read as a natural result of the tape degrading, not a gimmicky named control. Labeling options noted, not decided: neutral wording, or fold warp into the degrade switch's behavior.
 - 2026-12-02 7:31 PM PT (call): DESIGN NOTE: Lo-fi warping comes from the tape itself degrading, not from a separate lo-fi warp knob. Warp is a consequence of tape degradation. Drawing lists updated (warp knob removed).
 - 2026-12-02 7:28 PM PT: Luis asked for a simple desktop-DAW-only drawing list (website later). Written to drawing-list-daw.md: 6 pages plus the app icon.
 - 2026-12-02 7:19 PM PT: Luis asked for a comprehensive list of pages to hand-draw (website + desktop DAW); mobile app deferred. List at drawing-list.md.
@@ -529,3 +530,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 6:22 PM PT: commit 69c080b (SETUP.md: Affinity required app, design workflow, build languages; notes), https://github.com/Jeanmors/santoyi-DAR1/commit/69c080b2e880afe991bd972731bff279d3b245dc
 - 2026-12-02 6:25 PM PT: commit deda3c8 (languages confirmed: TypeScript, JavaScript, HTML), https://github.com/Jeanmors/santoyi-DAR1/commit/deda3c8d72d21d3afd80217f1eec32c937bc08b5
 - 2026-12-02 7:11 PM PT: commit b78193a (pitch control knob in addition to horizontal bar), https://github.com/Jeanmors/santoyi-DAR1/commit/b78193a33fb4e44d1f0a2a27cca42cc65e59918b
+- 2026-12-02 7:32 PM PT: commit 2f237a1 (lo-fi warp comes from tape degradation, no warp knob), https://github.com/Jeanmors/santoyi-DAR1/commit/2f237a1e7ce008d260313c0a5e2a36c6aa7f0dbe
