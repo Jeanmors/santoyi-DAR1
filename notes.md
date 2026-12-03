@@ -2,6 +2,8 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 6:21 PM PT: BUILD LANGUAGES (Luis): use TypeScript, "Java" and HTML to design/build DAR1. No slop. (Pending: confirm whether "Java" means JavaScript or the Java language.)
+- 2026-12-02 6:21 PM PT: Q11 DECIDED: B, Affinity is the polish app. SETUP.md added to the repo with the required download.
 - 2026-12-02 6:19 PM PT: UI DESIGN WORKFLOW DECIDED (Luis): everything starts hand-drawn by Luis, gets scanned, then is polished in a vector design app (candidates: Figma, Affinity Designer, Adobe Illustrator; 3D knob renders possible in Blender) so lines stay sharp at any screen size and keep the hand-drawn feel. 'How DAW interfaces get designed' added to the daily research. Luis wants the repo to list the required design app so opening it in Grok Build prompts him to download it; which app is PENDING Luis's pick. Luis asked to learn what TypeScript and HTML are.
 - 2026-12-02 6:09 PM PT: Follow DAW improvement trends and stay on the cutting edge (added to the daily research). Luis asked how to go about designing the DAW: hand drawing was established, but most DAWs look graphic-designed.
 - 2026-12-02 6:07 PM PT: Luis asked whether Ableton is open source (answer: no, closed-source commercial software).
@@ -319,6 +321,7 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
 - 2026-12-02: Luis asked (by voice) for a ranked top-two pick since he's too busy to decide: #1 login = Supabase Auth, #2 payments = Polar (shortlist at top of the research file).
 
 ## Daily Analog Hardware Research — Standing Directive (2026-12-02)
+- ADDED 2026-12-02 6:19 PM (Luis said yes): each run, also research HOW DAW AND PLUG-IN INTERFACES GET DESIGNED (hand-drawn art scanned and traced to vector; Figma, Affinity Designer and Illustrator workflows; 3D-rendered knobs and filmstrips; scaling to retina/high-DPI screens). Append dated findings with links to research-ui-design.md (create it if missing). Facts only.
 - MASTERFUL ANALOG RESEARCH MANDATE (2026-12-02 12:16 PM, Luis by voice — standing, daily): Research analog equipment at a MASTERFUL level: blueprints, prototypes, manuals, sound cards, tape heads, quality. Synthesize an efficient operating system with a PERFECT SANTOYI SOUND CARD by conglomerating the best historically great analog designs and emulating an authentic version of that, WHATEVER IT TAKES. Ongoing daily research mandate alongside the existing tape and hardware research runs.
 - QUALITY STANDARD (2026-12-02 12:17 PM, Luis by voice): NO AI SLOP — the design must be the most immaculately designed and perfect possible.
 - RESEARCH INPUT SOURCE — LUIS'S PHYSICAL TAPE REELS (2026-12-02 12:17 PM): Luis has physical tape reels he can SCAN to use as reference material for the project. Reel scanning is a research input source alongside the archival EE research. (Scans pending — file them here when Luis sends them.)
@@ -414,7 +417,10 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
    B) Plug-ins run in their own safe box, separate from the tape engine, like Bitwig — a crash doesn't stop the tape, and you reload just that plug-in; uses more memory and is more work to build.
    Why it's a crossroads: in-process hosting is the common pattern (by Bitwig's own description), while Bitwig's sandboxing is the clearly safer but less widely adopted design. Under the Best-Possible Directive this goes to Luis instead of an auto-pick.
 
+11. [DECIDED 2026-12-02 6:21 PM: B] UI polish app for the repo's required-download list (Grok Build setup): A) Figma, free, in the browser; B) Affinity Designer, free download; C) Adobe Illustrator, subscription. Once Luis picks, add a setup/requirements file to Jeanmors/santoyi-DAR1 that prompts him to download it.
+
 ### Crossroads Decisions (Luis's answers)
+- 2026-12-02 6:21 PM (Luis in chat: "B"), Q11 UI polish app: B, AFFINITY (free Canva app, formerly Affinity Designer; https://www.affinity.studio/). Workflow: hand-draw, scan, then polish into vector in Affinity. Repo setup file repo-docs/SETUP.md (pushed to the repo as SETUP.md) prompts him to download it when opening the repo in Grok Build.
 - 2026-12-02 6:01 PM (Luis in chat: "Stick to b then seems safer"), Q10 plug-in crash safety: B. Each plug-in runs in its own protected space, Bitwig-style, so a plug-in crash never stops the tape or audio. Luis asked what Bitwig does and picked B because it's safer.
 - 2026-12-02 2:33 PM: CONFIRMED by Luis (final): the Products tab is removed. Menu: Home, DAR1, SF-1A, About; each product gets its own link.
 - 2026-12-02 2:27 PM: Third homepage menu tab: **About** (not Vision). Menu: Home, Products, About.
@@ -510,3 +516,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 4:04 PM PT: Notes save — notes.md, research files, repo-docs, and prototype source (CMake, README, tests). Commit 0c25838, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/0c258386bf759f29fdff355f1f89b8086a61f710).
 - 2026-12-02 5:32 PM PT: Notes save — notes.md and research-reddit-tape-daws.md. Commit b336529, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/b3365292fcfcc2417178a7cde1a6ad3759e8f9eb).
 - 2026-12-02 5:57 PM PT: Daily research run 1 — notes.md, lessons.md, knowledge-base.md, research-modern-daws.md. Commit 3e93e89, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/3e93e8940750b831da81d36d1de2ead834ebc959).
+- 2026-12-02 6:20 PM PT: commit bd39586 (notes: UI design workflow, trends, Q10), https://github.com/Jeanmors/santoyi-DAR1/commit/bd39586a9845462519cf8eb9a8fae437482761e9
