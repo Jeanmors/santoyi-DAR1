@@ -2,6 +2,10 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:10 PM PT: Pitch control should also be a knob, in addition to the horizontal pitch bar (both controls on the UI).
+- 2026-12-02 7:08 PM PT: Brand spelling confirmed by Luis: "Santoyi" (with an I).
+- 2026-12-02 6:37–6:50 PM PT (call): Luis asked for AI mockups as visual reference only (not product art, not saved to repo); wants renders in dry blacks, grays and white, no blue blueprint lighting; first mockup judged sloppy (invented elements, lo-fi warp effect look); second faithful to blueprint. Design reference compiled in chat (scratch: design-reference-draft.md): decisions, DAW trends, criticized gimmicky UI patterns, and what people call AI slop; assessment: DAR1 as logged is positioned against AI slop.
+- 2026-12-02 6:48 PM PT (call): Luis asked whether DAR1 is or can be public domain. Answered with facts: new code and art are automatically copyrighted to the creator; public domain (e.g., a CC0 or Unlicense dedication) lets anyone copy, change and sell it, which conflicts with the $45 paid unlock; open-source licenses (MIT, GPL) keep the creator's copyright. The languages don't affect this. Notes have 'open source in spirit', copyright handled at launch, and the public-domain rule for SF-1A missing parts; no license chosen yet.
 - 2026-12-02 6:24 PM PT: Confirmed: "Java" = JavaScript. Build languages are TypeScript, JavaScript and HTML.
 - 2026-12-02 6:21 PM PT: BUILD LANGUAGES (Luis): use TypeScript, JavaScript and HTML to design/build DAR1. No slop. (Luis confirmed 6:24 PM that "Java" meant JavaScript.)
 - 2026-12-02 6:21 PM PT: Q11 DECIDED: B, Affinity is the polish app. SETUP.md added to the repo with the required download.
@@ -421,6 +425,7 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
 11. [DECIDED 2026-12-02 6:21 PM: B] UI polish app for the repo's required-download list (Grok Build setup): A) Figma, free, in the browser; B) Affinity Designer, free download; C) Adobe Illustrator, subscription. Once Luis picks, add a setup/requirements file to Jeanmors/santoyi-DAR1 that prompts him to download it.
 
 ### Crossroads Decisions (Luis's answers)
+- 2026-12-02 7:08 PM (Luis in chat: "Yes"): BRAND SPELLING CONFIRMED: "Santoyi" with an I at the end.
 - 2026-12-02 6:21 PM (Luis in chat: "B"), Q11 UI polish app: B, AFFINITY (free Canva app, formerly Affinity Designer; https://www.affinity.studio/). Workflow: hand-draw, scan, then polish into vector in Affinity. Repo setup file repo-docs/SETUP.md (pushed to the repo as SETUP.md) prompts him to download it when opening the repo in Grok Build.
 - 2026-12-02 6:01 PM (Luis in chat: "Stick to b then seems safer"), Q10 plug-in crash safety: B. Each plug-in runs in its own protected space, Bitwig-style, so a plug-in crash never stops the tape or audio. Luis asked what Bitwig does and picked B because it's safer.
 - 2026-12-02 2:33 PM: CONFIRMED by Luis (final): the Products tab is removed. Menu: Home, DAR1, SF-1A, About; each product gets its own link.
@@ -519,3 +524,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 5:57 PM PT: Daily research run 1 — notes.md, lessons.md, knowledge-base.md, research-modern-daws.md. Commit 3e93e89, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/3e93e8940750b831da81d36d1de2ead834ebc959).
 - 2026-12-02 6:20 PM PT: commit bd39586 (notes: UI design workflow, trends, Q10), https://github.com/Jeanmors/santoyi-DAR1/commit/bd39586a9845462519cf8eb9a8fae437482761e9
 - 2026-12-02 6:22 PM PT: commit 69c080b (SETUP.md: Affinity required app, design workflow, build languages; notes), https://github.com/Jeanmors/santoyi-DAR1/commit/69c080b2e880afe991bd972731bff279d3b245dc
+- 2026-12-02 6:25 PM PT: commit deda3c8 (languages confirmed: TypeScript, JavaScript, HTML), https://github.com/Jeanmors/santoyi-DAR1/commit/deda3c8d72d21d3afd80217f1eec32c937bc08b5
