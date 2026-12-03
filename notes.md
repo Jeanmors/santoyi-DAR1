@@ -558,3 +558,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 7:42 PM PT: commit 4e5f79e (no fabricated hiss; complexity stays), https://github.com/Jeanmors/santoyi-DAR1/commit/4e5f79e6aad6b57cde314f51dd6a6e163f3a9db4
 - 2026-12-02 8:02 PM PT: commit 75c5d6b (drawing lists, tape formats reference, notes), https://github.com/Jeanmors/santoyi-DAR1/commit/75c5d6b978db56dd854e61297c81e7a8c2ace8da
 - 2026-12-02 8:02 PM PT: commit 017a12b (font sample renderer script; PNGs not pushed, text-only push tool), https://github.com/Jeanmors/santoyi-DAR1/commit/017a12b46127c2597b92c1c2e61a9c204fd6862d
+- 2026-12-02 8:40 PM PT: commit d6fc9dd (notes.md and repo-docs/SETUP.md), https://github.com/Jeanmors/santoyi-DAR1/commit/d6fc9ddc514beb4f41ccb1ab2fcfcecd955f8873
