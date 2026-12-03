@@ -54,9 +54,15 @@ target_compile_definitions(SantoyiDAR PRIVATE
     JUCE_WEB_BROWSER=0
     JUCE_USE_CURL=0
     JUCE_APPLICATION_NAME_STRING="$<TARGET_PROPERTY:SantoyiDAR,JUCE_PRODUCT_NAME>"
-    JUCE_APPLICATION_VERSION_STRING="$<TARGET_PROPERTY:SantoyiDAR,JUCE_VERSION>"
-    JUCE_ALSA=1
-    JUCE_JACK=1)
+    JUCE_APPLICATION_VERSION_STRING="$<TARGET_PROPERTY:SantoyiDAR,JUCE_VERSION>")
+
+# JACK and ALSA are the Linux sound paths. This Mac uses Core Audio.
+# Turning JACK on here fails the build, because JACK is not installed.
+if(UNIX AND NOT APPLE)
+    target_compile_definitions(SantoyiDAR PRIVATE JUCE_ALSA=1 JUCE_JACK=1)
+else()
+    target_compile_definitions(SantoyiDAR PRIVATE JUCE_ALSA=0 JUCE_JACK=0)
+endif()
 
 target_link_libraries(SantoyiDAR
     PRIVATE

@@ -24,6 +24,11 @@ No AI-generated visuals. All art is Luis's own.
 
 If Affinity is not confirmed installed (the box above is unchecked), ask Luis to download it from the link above before starting any UI or asset work.
 
-## Build languages (Luis, 2026-12-02)
+## Build languages (Luis, 2026-12-03)
 
-DAR1 is designed and built with **TypeScript, JavaScript and HTML**. No slop.
+One package. Two languages. Do not ask Luis to pick.
+
+- **Santoyi, the company website:** TypeScript, JavaScript, and HTML.
+- **DAR1, the DAW:** C++. The tape machine lives in `prototype/`.
+
+The 2026-12-02 line that said DAR1 was TypeScript was wrong. Luis corrected it on 2026-12-03.
