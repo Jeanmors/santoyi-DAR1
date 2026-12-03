@@ -556,3 +556,5 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 7:40 PM PT: commit ca8c876 (hiss natural only at very low gain), https://github.com/Jeanmors/santoyi-DAR1/commit/ca8c876b2d7a81ab0661799beed814a168d6ef7e
 - 2026-12-02 7:41 PM PT: commit a73d552 (hiss from interface or DAW gain staging, not modeled tape), https://github.com/Jeanmors/santoyi-DAR1/commit/a73d552c06dfef329ae90cbb457ab1b701058f95
 - 2026-12-02 7:42 PM PT: commit 4e5f79e (no fabricated hiss; complexity stays), https://github.com/Jeanmors/santoyi-DAR1/commit/4e5f79e6aad6b57cde314f51dd6a6e163f3a9db4
+- 2026-12-02 8:02 PM PT: commit 75c5d6b (drawing lists, tape formats reference, notes), https://github.com/Jeanmors/santoyi-DAR1/commit/75c5d6b978db56dd854e61297c81e7a8c2ace8da
+- 2026-12-02 8:02 PM PT: commit 017a12b (font sample renderer script; PNGs not pushed, text-only push tool), https://github.com/Jeanmors/santoyi-DAR1/commit/017a12b46127c2597b92c1c2e61a9c204fd6862d
