@@ -2,7 +2,8 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
-- 2026-12-02 6:21 PM PT: BUILD LANGUAGES (Luis): use TypeScript, "Java" and HTML to design/build DAR1. No slop. (Pending: confirm whether "Java" means JavaScript or the Java language.)
+- 2026-12-02 6:24 PM PT: Confirmed: "Java" = JavaScript. Build languages are TypeScript, JavaScript and HTML.
+- 2026-12-02 6:21 PM PT: BUILD LANGUAGES (Luis): use TypeScript, JavaScript and HTML to design/build DAR1. No slop. (Luis confirmed 6:24 PM that "Java" meant JavaScript.)
 - 2026-12-02 6:21 PM PT: Q11 DECIDED: B, Affinity is the polish app. SETUP.md added to the repo with the required download.
 - 2026-12-02 6:19 PM PT: UI DESIGN WORKFLOW DECIDED (Luis): everything starts hand-drawn by Luis, gets scanned, then is polished in a vector design app (candidates: Figma, Affinity Designer, Adobe Illustrator; 3D knob renders possible in Blender) so lines stay sharp at any screen size and keep the hand-drawn feel. 'How DAW interfaces get designed' added to the daily research. Luis wants the repo to list the required design app so opening it in Grok Build prompts him to download it; which app is PENDING Luis's pick. Luis asked to learn what TypeScript and HTML are.
 - 2026-12-02 6:09 PM PT: Follow DAW improvement trends and stay on the cutting edge (added to the daily research). Luis asked how to go about designing the DAW: hand drawing was established, but most DAWs look graphic-designed.
@@ -517,3 +518,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 5:32 PM PT: Notes save — notes.md and research-reddit-tape-daws.md. Commit b336529, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/b3365292fcfcc2417178a7cde1a6ad3759e8f9eb).
 - 2026-12-02 5:57 PM PT: Daily research run 1 — notes.md, lessons.md, knowledge-base.md, research-modern-daws.md. Commit 3e93e89, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/3e93e8940750b831da81d36d1de2ead834ebc959).
 - 2026-12-02 6:20 PM PT: commit bd39586 (notes: UI design workflow, trends, Q10), https://github.com/Jeanmors/santoyi-DAR1/commit/bd39586a9845462519cf8eb9a8fae437482761e9
+- 2026-12-02 6:22 PM PT: commit 69c080b (SETUP.md: Affinity required app, design workflow, build languages; notes), https://github.com/Jeanmors/santoyi-DAR1/commit/69c080b2e880afe991bd972731bff279d3b245dc

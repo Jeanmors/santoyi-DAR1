@@ -26,4 +26,4 @@ If Affinity is not confirmed installed (the box above is unchecked), ask Luis to
 
 ## Build languages (Luis, 2026-12-02)
 
-DAR1 is designed and built with **TypeScript, HTML and "Java"** (still to confirm whether that means JavaScript or the Java language). No slop.
+DAR1 is designed and built with **TypeScript, JavaScript and HTML**. No slop.
