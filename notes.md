@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:34 PM PT (call): OPEN FEEDBACK (not a decision): Luis feels the lo-fi warping feature is a little on the nose, too obvious as a named effect; reconsidering whether it should exist as a distinct feature or be toned down/reframed.
 - 2026-12-02 7:34 PM PT (call): DESIGN NOTE: Lo-fi warping is driven by the gain/volume at the top of the mixer. If gain is too low, audio is picked up as if from a degrading cassette reel and a tape head that hasn't been demagnetized, which is what makes it immersive. User can keep/sustain the degradation at that level (intent: sustained, controllable degradation as a core immersive feature of using old tape decks; Luis trailed off mid-sentence). Add a small "explain to the user" info tab describing this behavior.
 - 2026-12-02 7:33 PM PT (call): DESIGN RULE (Luis): anything that is just words (e.g., File and Edit menus) does not need to be hand-drawn; standardized or public-domain fonts are fine for text. Only the visual/graphical parts of the DAW need hand-drawn art.
 - 2026-12-02 7:33 PM PT (call): DESIGN NOTE: File and Edit menu text uses a chip-tune / pixelated old-internet style font, public domain (specific font not chosen).
@@ -536,3 +537,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 7:32 PM PT: commit 2f237a1 (lo-fi warp comes from tape degradation, no warp knob), https://github.com/Jeanmors/santoyi-DAR1/commit/2f237a1e7ce008d260313c0a5e2a36c6aa7f0dbe
 - 2026-12-02 7:33 PM PT: commit a58c03b (warp label cheesy; warp as natural tape degradation), https://github.com/Jeanmors/santoyi-DAR1/commit/a58c03bc7c32b3b78646d6c962eb2b9079256358
 - 2026-12-02 7:34 PM PT: commit 39e1b42 (pixel menu font; text uses fonts, graphics hand-drawn), https://github.com/Jeanmors/santoyi-DAR1/commit/39e1b420a8aaf33e5636959055723c61f5aae19f
+- 2026-12-02 7:35 PM PT: commit 2341460 (warp driven by low mixer gain; sustainable degradation; info tab), https://github.com/Jeanmors/santoyi-DAR1/commit/2341460b55b25718ce8598498e3e390421be2a95
