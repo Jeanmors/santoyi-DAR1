@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:34 PM PT (call): DESIGN NOTE: Lo-fi warping is driven by the gain/volume at the top of the mixer. If gain is too low, audio is picked up as if from a degrading cassette reel and a tape head that hasn't been demagnetized, which is what makes it immersive. User can keep/sustain the degradation at that level (intent: sustained, controllable degradation as a core immersive feature of using old tape decks; Luis trailed off mid-sentence). Add a small "explain to the user" info tab describing this behavior.
 - 2026-12-02 7:33 PM PT (call): DESIGN RULE (Luis): anything that is just words (e.g., File and Edit menus) does not need to be hand-drawn; standardized or public-domain fonts are fine for text. Only the visual/graphical parts of the DAW need hand-drawn art.
 - 2026-12-02 7:33 PM PT (call): DESIGN NOTE: File and Edit menu text uses a chip-tune / pixelated old-internet style font, public domain (specific font not chosen).
 - 2026-12-02 7:31 PM PT (call): Luis thinks "lo-fi warp knob" sounds cheesy as a label. Warping should read as a natural result of the tape degrading, not a gimmicky named control. Labeling options noted, not decided: neutral wording, or fold warp into the degrade switch's behavior.
@@ -534,3 +535,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 7:11 PM PT: commit b78193a (pitch control knob in addition to horizontal bar), https://github.com/Jeanmors/santoyi-DAR1/commit/b78193a33fb4e44d1f0a2a27cca42cc65e59918b
 - 2026-12-02 7:32 PM PT: commit 2f237a1 (lo-fi warp comes from tape degradation, no warp knob), https://github.com/Jeanmors/santoyi-DAR1/commit/2f237a1e7ce008d260313c0a5e2a36c6aa7f0dbe
 - 2026-12-02 7:33 PM PT: commit a58c03b (warp label cheesy; warp as natural tape degradation), https://github.com/Jeanmors/santoyi-DAR1/commit/a58c03bc7c32b3b78646d6c962eb2b9079256358
+- 2026-12-02 7:34 PM PT: commit 39e1b42 (pixel menu font; text uses fonts, graphics hand-drawn), https://github.com/Jeanmors/santoyi-DAR1/commit/39e1b420a8aaf33e5636959055723c61f5aae19f
