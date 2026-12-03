@@ -2,6 +2,10 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 6:19 PM PT: UI DESIGN WORKFLOW DECIDED (Luis): everything starts hand-drawn by Luis, gets scanned, then is polished in a vector design app (candidates: Figma, Affinity Designer, Adobe Illustrator; 3D knob renders possible in Blender) so lines stay sharp at any screen size and keep the hand-drawn feel. 'How DAW interfaces get designed' added to the daily research. Luis wants the repo to list the required design app so opening it in Grok Build prompts him to download it; which app is PENDING Luis's pick. Luis asked to learn what TypeScript and HTML are.
+- 2026-12-02 6:09 PM PT: Follow DAW improvement trends and stay on the cutting edge (added to the daily research). Luis asked how to go about designing the DAW: hand drawing was established, but most DAWs look graphic-designed.
+- 2026-12-02 6:07 PM PT: Luis asked whether Ableton is open source (answer: no, closed-source commercial software).
+- 2026-12-02 6:01 PM PT: Q10 DECIDED: B, plug-ins run sandboxed like Bitwig, so a crash never stops the tape (logged under Crossroads Decisions).
 - 2026-12-02 5:58 PM: DAILY RESEARCH RUN 1. Archival sources: Studer A800 service notes, TEAC 80-8 manual, Otari MX-5050 alignment (Research Log). EE lesson 1: bias and erase circuitry (lessons.md). Modern DAWs: Ableton Live 12 and Bitwig 5.x (research-modern-daws.md). Knowledge base and sound card candidate map started (knowledge-base.md). Two top picks added; crossroads Q10 (plug-in crash safety) added and ASKED. Research phase NOT complete (day 1 of 7).
 - 2026-12-02 5:56 PM PT: "Do not stop, we're building a monster engine." Research continues nonstop. The only Santoyi DAR thing My Main Dawg should remind Luis of is approving this bot's GitHub access, repeated until he approves (request sent to My Main Dawg).
 - 2026-12-02 5:54 PM PT: Add Reason 10 (Reason Studios) as an additional reference point. Luis thinks Reason is overly convoluted, but its look fits what we want. Direction: less gimmick, more substance, while keeping a tape-friendly UI.
@@ -405,12 +409,13 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
    A) Portastudio-style ±12%, as on Luis’s Yamaha MT-8X (SOS, February 1994).
    B) Professional wide varispeed, as on the Otari MTR-15 (official spec: ±50% from nominal).
 
-10. [ASKED 2026-12-02] Plug-in crash safety (research-modern-daws.md). When a plug-in (VST) crashes, what should DAR1 do?
+10. [DECIDED 2026-12-02 6:01 PM: B] Plug-in crash safety (research-modern-daws.md). When a plug-in (VST) crashes, what should DAR1 do?
    A) Plug-ins run inside the main program — lightest on memory, the usual way (Bitwig itself calls its own approach "unusual among DAWs"), but one bad plug-in can stop all audio.
    B) Plug-ins run in their own safe box, separate from the tape engine, like Bitwig — a crash doesn't stop the tape, and you reload just that plug-in; uses more memory and is more work to build.
    Why it's a crossroads: in-process hosting is the common pattern (by Bitwig's own description), while Bitwig's sandboxing is the clearly safer but less widely adopted design. Under the Best-Possible Directive this goes to Luis instead of an auto-pick.
 
 ### Crossroads Decisions (Luis's answers)
+- 2026-12-02 6:01 PM (Luis in chat: "Stick to b then seems safer"), Q10 plug-in crash safety: B. Each plug-in runs in its own protected space, Bitwig-style, so a plug-in crash never stops the tape or audio. Luis asked what Bitwig does and picked B because it's safer.
 - 2026-12-02 2:33 PM: CONFIRMED by Luis (final): the Products tab is removed. Menu: Home, DAR1, SF-1A, About; each product gets its own link.
 - 2026-12-02 2:27 PM: Third homepage menu tab: **About** (not Vision). Menu: Home, Products, About.
 - 2026-12-02 2:07 PM (Luis by voice), WEBSITE PLATFORM: santoyi.com will be built on SQUARESPACE. Start with the existing bones (like the minimal Llama Records Squarespace page), then add his own ideas little by little. (Note for the record: this touches auth checklist step 1, domain and hosting, and how the Auth.js login, trial download and online mix/edit backup attach to the site. Those are not yet reconciled.)
@@ -504,3 +509,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 2:17 PM: STYLE REFERENCE LOOKUP: the ProCo RAT is a distortion pedal from Pro Co Sound (Kalamazoo, Michigan), first produced in 1979. Its look is black painted metal with white silk-screened lettering. The first 'Big Box' run (1979-81) used a wrap-around enclosure; the 1984 small box had a white block logo and the 1986 'Black Face' thin white lines. The RAT 2 (1988 on) uses a glow-in-the-dark overlay. Sources: ratdistortion.com/topic/about, JHS Pedals RAT history, Wikipedia.
 - 2026-12-02 4:04 PM PT: Notes save — notes.md, research files, repo-docs, and prototype source (CMake, README, tests). Commit 0c25838, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/0c258386bf759f29fdff355f1f89b8086a61f710).
 - 2026-12-02 5:32 PM PT: Notes save — notes.md and research-reddit-tape-daws.md. Commit b336529, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/b3365292fcfcc2417178a7cde1a6ad3759e8f9eb).
+- 2026-12-02 5:57 PM PT: Daily research run 1 — notes.md, lessons.md, knowledge-base.md, research-modern-daws.md. Commit 3e93e89, https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/3e93e8940750b831da81d36d1de2ead834ebc959).
