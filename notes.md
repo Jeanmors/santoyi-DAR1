@@ -2,6 +2,9 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:31 PM PT (call): DESIGN NOTE: Lo-fi warping comes from the tape itself degrading, not from a separate lo-fi warp knob. Warp is a consequence of tape degradation. Drawing lists updated (warp knob removed).
+- 2026-12-02 7:28 PM PT: Luis asked for a simple desktop-DAW-only drawing list (website later). Written to drawing-list-daw.md: 6 pages plus the app icon.
+- 2026-12-02 7:19 PM PT: Luis asked for a comprehensive list of pages to hand-draw (website + desktop DAW); mobile app deferred. List at drawing-list.md.
 - 2026-12-02 7:10 PM PT: Pitch control should also be a knob, in addition to the horizontal pitch bar (both controls on the UI).
 - 2026-12-02 7:08 PM PT: Brand spelling confirmed by Luis: "Santoyi" (with an I).
 - 2026-12-02 6:37–6:50 PM PT (call): Luis asked for AI mockups as visual reference only (not product art, not saved to repo); wants renders in dry blacks, grays and white, no blue blueprint lighting; first mockup judged sloppy (invented elements, lo-fi warp effect look); second faithful to blueprint. Design reference compiled in chat (scratch: design-reference-draft.md): decisions, DAW trends, criticized gimmicky UI patterns, and what people call AI slop; assessment: DAR1 as logged is positioned against AI slop.
@@ -525,3 +528,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 6:20 PM PT: commit bd39586 (notes: UI design workflow, trends, Q10), https://github.com/Jeanmors/santoyi-DAR1/commit/bd39586a9845462519cf8eb9a8fae437482761e9
 - 2026-12-02 6:22 PM PT: commit 69c080b (SETUP.md: Affinity required app, design workflow, build languages; notes), https://github.com/Jeanmors/santoyi-DAR1/commit/69c080b2e880afe991bd972731bff279d3b245dc
 - 2026-12-02 6:25 PM PT: commit deda3c8 (languages confirmed: TypeScript, JavaScript, HTML), https://github.com/Jeanmors/santoyi-DAR1/commit/deda3c8d72d21d3afd80217f1eec32c937bc08b5
+- 2026-12-02 7:11 PM PT: commit b78193a (pitch control knob in addition to horizontal bar), https://github.com/Jeanmors/santoyi-DAR1/commit/b78193a33fb4e44d1f0a2a27cca42cc65e59918b
