@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:40 PM PT (call): No fabricated hiss from fake tape; hiss is only the natural low-gain behavior of the interface or UI. BUT Luis does NOT want to reduce or retract from the convoluted, nuanced version of the product: the complexity and nuance stay.
 - 2026-12-02 7:40 PM PT (call): HISS REFINEMENT (Luis): low-gain hiss comes from either the physical audio interface OR the DAW's own UI gain staging. It is natural to both, NOT a tape artifact to model/simulate, and is never emphasized or artificially boosted. (First said interface only, then broadened to interface or DAW gain staging.)
 - 2026-12-02 7:39 PM PT (call): HISS RULE (Luis, resolves the trailed-off sentence): hiss should be natural, not emphasized. It appears only at very low gain/volume (like Ableton's low-volume hiss) and occurs naturally in that context; no artificial or boosted hiss.
 - 2026-12-02 7:36 PM PT (call): DEGRADATION MODE REDESIGN (Luis, replaces all lo-fi warp notes):
@@ -550,3 +551,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 7:35 PM PT: commit beab543 (open feedback: lo-fi warp feels on the nose), https://github.com/Jeanmors/santoyi-DAR1/commit/beab543f78968beb97dfed6047fc1ab47b8d0ce9
 - 2026-12-02 7:37 PM PT: commit 97826fe (degradation mode redesign replaces lo-fi warp knob), https://github.com/Jeanmors/santoyi-DAR1/commit/97826fe29ceac73aee81d1fbf692b7c763b848ae
 - 2026-12-02 7:40 PM PT: commit ca8c876 (hiss natural only at very low gain), https://github.com/Jeanmors/santoyi-DAR1/commit/ca8c876b2d7a81ab0661799beed814a168d6ef7e
+- 2026-12-02 7:41 PM PT: commit a73d552 (hiss from interface or DAW gain staging, not modeled tape), https://github.com/Jeanmors/santoyi-DAR1/commit/a73d552c06dfef329ae90cbb457ab1b701058f95
