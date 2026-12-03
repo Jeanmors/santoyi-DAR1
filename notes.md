@@ -572,6 +572,9 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 8:40 PM PT: commit d6fc9dd (notes.md and repo-docs/SETUP.md), https://github.com/Jeanmors/santoyi-DAR1/commit/d6fc9ddc514beb4f41ccb1ab2fcfcecd955f8873
 - 2026-12-02 9:20 PM PT: commit 08e88c2 (push-log sync for d6fc9dd daily notes save), https://github.com/Jeanmors/santoyi-DAR1/commit/08e88c2bcc79c961c4e4bf681429219a1d6bc09d
 - 2026-12-03 9:38 AM PT: commit 6904a3b (restored full notes.md from 7edd0b5 + Analog Research Log section), https://github.com/Jeanmors/santoyi-DAR1/commit/6904a3be9366ccf35e3e93e7abf38757db8648fa
+- 2026-12-03 10:17 AM PT: commit a4d2f44 (notes.md, research-hand-coding.md, research-anti-ai-devs.md, research-ableton-ai.md), https://github.com/Jeanmors/santoyi-DAR1/commit/a4d2f445939c38556950e86dc0cde3f28c2caa2a
+- 2026-12-03 10:17 AM PT: commit 05e2f82 (research-ableton-toolchain.md, research-ai-coding-surveys.md, research-ai-ethics.md, research-reddit-reception.md), https://github.com/Jeanmors/santoyi-DAR1/commit/05e2f8227baf14e05337460ddba88669e0bf1299
+- 2026-12-03 10:17 AM PT: commit 5ad634a (research-indie-daws.md), https://github.com/Jeanmors/santoyi-DAR1/commit/5ad634ad402749babfdb4e2594807fbb539bce99
 
 ## Analog Research Log
 _Dated 2026-12-03. Inspiration sources only. Nothing plagiarized or copied from manuals, schematics, or blueprints. All observations synthesized in original wording from public archival descriptions, period reviews, and manufacturer design statements. No copyrighted material reproduced._
