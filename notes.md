@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-02 7:39 PM PT (call): HISS RULE (Luis, resolves the trailed-off sentence): hiss should be natural, not emphasized. It appears only at very low gain/volume (like Ableton's low-volume hiss) and occurs naturally in that context; no artificial or boosted hiss.
 - 2026-12-02 7:36 PM PT (call): DEGRADATION MODE REDESIGN (Luis, replaces all lo-fi warp notes):
   - Lo-fi warp knob is killed entirely.
   - New: "Degradation mode" on/off button (Luis likes it).
@@ -546,3 +547,4 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-02 7:34 PM PT: commit 39e1b42 (pixel menu font; text uses fonts, graphics hand-drawn), https://github.com/Jeanmors/santoyi-DAR1/commit/39e1b420a8aaf33e5636959055723c61f5aae19f
 - 2026-12-02 7:35 PM PT: commit 2341460 (warp driven by low mixer gain; sustainable degradation; info tab), https://github.com/Jeanmors/santoyi-DAR1/commit/2341460b55b25718ce8598498e3e390421be2a95
 - 2026-12-02 7:35 PM PT: commit beab543 (open feedback: lo-fi warp feels on the nose), https://github.com/Jeanmors/santoyi-DAR1/commit/beab543f78968beb97dfed6047fc1ab47b8d0ce9
+- 2026-12-02 7:37 PM PT: commit 97826fe (degradation mode redesign replaces lo-fi warp knob), https://github.com/Jeanmors/santoyi-DAR1/commit/97826fe29ceac73aee81d1fbf692b7c763b848ae
