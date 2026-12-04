@@ -42,3 +42,35 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **Plug-in crash isolation** is the clearest architectural difference found today. Bitwig isolates plug-ins and the engine, and by Bitwig's own account that is unusual among DAWs. Neither opened Ableton source describes plug-in sandboxing. (Absence in today's sources is not proof Ableton lacks it; to verify.)
 - Reviewers' main complaint about both is **growing complexity**, which bears on Luis's "simpler and more efficient" bar.
 - To dig into next: Ableton's own documentation on plug-in crash handling; how each engine uses CPU cores (multicore scheduling); recording/punch-in behavior; REAPER and Pro Tools for comparison.
+
+## 2026-12-03 — Reason 12 (Reason Studios) and Pro Tools 2026.11
+
+### Reason 12 — rack visual language and what makes it feel convoluted (Reason 10 reference point, per Luis 5:54 PM)
+**Visual language (Sound On Sound review, Simon Sherbourne, Jan 2022)**
+- Reason's appeal has always been visual: a virtual rack of skeuomorphic hardware-style devices, and the Rack spins round to show "wobbly patch cables" on the back.
+- Before v12 the fixed-width Rack looked "poky" on HD monitors and grainy on retina screens. Reason 12 rebuilt the graphics engine: Rack, Browser and Mixer now render at double resolution on retina/UHD/4K, device panels were reworked with more detail and lighting, and the whole app scales independently of the OS setting. Device guidelines had required high-resolution panel art for years before the Rack could show it.
+- Gap noted by the reviewer and early users: you can't zoom the Rack separately from the rest of the app.
+- Since v11 the Rack also runs as a plug-in inside other DAWs; Reason Studios added the Reason+ subscription route.
+- Source: https://www.soundonsound.com/reviews/reason-studios-reason-12
+
+**Why users call it convoluted (forum)**
+- A long-time user on r/reasoners says that once a template grows (routing sampler pads to separate mix channels, buses, Combinator patches for controller mapping) it becomes "one big mess of wires, rack devices, mix channels," that hiding cables "seems to do nothing," and that the clutter is "killing the joy of making music."
+- Source: https://www.reddit.com/r/reasoners/comments/u8fof9/reason_turns_into_a_mess_once_your_project_and/
+- Observation (fact pattern, not advice): the praised part is the hardware look and patching metaphor; the complaint is that cable patching and nested Combinators don't scale to big sessions.
+
+### Pro Tools 2026.11 (Avid release notes, released Nov 3, 2026; .1 Nov 18; .2 Dec 3)
+- New **Extensions** framework: Avid and third-party tools open inside Pro Tools from an Extensions menu, even with no session open, with a refreshed tabbed side panel.
+- **Stem Separator** Extension: splits audio into up to six stems (vocals, drums, bass, guitar, keys, other); Avid states all AI processing runs locally, no cloud upload.
+- **MPE** support: per-note pitch, timbre and amplitude, edited in dedicated automation lanes.
+- **Windows native High-DPI**: per-monitor DPI awareness; all Avid plug-ins HiDPI-aware, plus a new scaling option for third-party plug-ins.
+- Requirements listed: 16 GB RAM, iLok licence, dedicated audio drive recommended; macOS up to "Golden Gate 27.2.x" and Windows 11.
+- Electrical Audio (Albini's studio) still runs Pro Tools Ultimate 2024.10 rigs alongside its Studer A820s, with Sync HD units to SMPTE-lock Pro Tools to tape and splitter boxes to dump tape to Pro Tools (https://www.electricalaudio.com/recorders).
+- Source: https://kb.avid.com/pkb/articles/en_US/Knowledge/Pro-Tools-2026-11-Release-Notes
+
+## Trends — 2026-12-03 (last few months, dated sources opened today)
+- **Cubase 16** (Steinberg release notes, Nov 4, 2026): Instrument Stacks (layer several instruments on one track), a redesigned searchable non-modal Settings workspace, six-category stem separation (zplane), in-house spectral AudioWarp modes, redesigned tempo detection. https://www.steinberg.net/cubase/release-notes/16/
+- **Ableton Live 13 public beta** (MusicRadar, Matt Mullen, Nov 10, 2026; Ableton beta notes up to 13.0b29, Dec 2, 2026): Step Sequencer (8–128 steps, per-lane rate/direction/swing), Drum Synth, ARA 2 in Clip View, Clipper and Transient Shaper, and Looplet, a four-playhead looper "inspired by classic tape looping techniques" with a tape-style pitch glide on stop/start; MusicRadar notes "no AI anywhere to be seen." https://www.musicradar.com/music-tech/ableton-live-13-is-here-everything-you-need-to-know-about-lives-latest-update · https://www.ableton.com/en/release-notes/live-13-beta/
+- **Pro Tools 2026.11** (Nov 3, 2026): local AI stem separation, Extensions, MPE, Windows HiDPI (details above).
+- **Plug-in formats** (Sonore blog, Oct 27, 2026): Steinberg moved the VST3 SDK to the MIT licence with VST 3.8 (Oct 2025; current 3.8.1, Aug 2026), no signed agreement needed; CLAP is at 1.2.10 (Jul 2026) with stable hosts Bitwig, REAPER, FL Studio and Studio One; Apple calls AUv2 "in maintenance mode" and Logic for iPad takes only AUv3; Rosetta stays through macOS 27. https://sonore.dev/blog/plugin-formats-clap-vst3-au-aax-lv2/
+- **Tape emulation** (Audio Plugin Guy, Oct 26, 2026): Carbon Fiber's free Casetera emulates cassette and studio tape with four formulations (Warm ferric, Classic chrome, Crisp, Ruin), Drive/Bias, Wear (crinkle, HF loss, stereo drift), separate Wow/Flutter/Hiss, a "Servo Locked" switch to remove transport pitch drift, and auto-gain; VST3/CLAP/AU. https://www.audiopluginguy.com/news-carbon-fiber-plugins-has-released-casetera-a-free-audio-plugin-that-emulates-compact-cassette-and-studio-tape/
+- Cross-release pattern (observation): three of four major November releases added built-in stem separation; two of them stress local/offline processing (Pro Tools explicitly).

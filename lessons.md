@@ -27,3 +27,28 @@ Sources (opened 2026-12-02):
 - Otari MX-5050 MKIV-2/BIII-2 manual, Audio Alignment (digital edition): https://otarimx5050.com/library/manuals/mkiv-2-biii-2-manual/audio-alignment/
 - Studer A800 service notes (Internet Archive text): https://archive.org/stream/Studer_A800_service_notes/Studer_A800_service_notes_djvu.txt
 - Tape Op #20, intro to analog tape deck calibration: https://tapeop.com/interviews/20/intro-analog-tape-deck-calibration-fun (search-result excerpt only, not opened in full)
+
+## 2026-12-03 — Lesson 2: Preamp topology (how a mic signal gets made big)
+
+**Here's what I learned today**
+- A mic puts out a tiny signal. The preamp has to lift it by anywhere from almost nothing (a loud guitar amp) to 70 dB or more (a whisper) — a range of over 3,000 to one (AudioTechnology, Rob Squire). How a design gets all that gain without adding noise or running out of headroom is its "topology."
+- **Old broadcast way:** one fixed-gain amp, with pads in front to turn it down. Simple, but the noise floor never moves, so quiet sources suffer.
+- **Neve 1073 way (stacked class-A stages):** two transistor gain stages working together bring the mic up to about -15 dBu, then a transformer-coupled output amp lifts it to line level (AMS Neve history). The big red gain switch is a multi-pole switch that changes which stages are in the path and how hard each works, so each stage stays in its sweet spot, and at low gain whole stages drop out (Squire). Transformers on the way in and out were there for isolation from hum and interference; Neve says the warm saturation they add was a happy accident.
+- **API 312 way (one op-amp with feedback):** an input transformer gives about 7× voltage gain for free, then a single 2520 discrete op-amp does all the variable gain by feeding some of its output back to its own input (more feedback, less gain and less noise), then a special four-winding output transformer (SOS, Hugh Robjohns). SOS measured second harmonics at low levels shifting toward third as the level rises, which the reviewer describes as fast and dynamic with "a hint of low-level grit."
+- **Transformer vs no transformer:** a transformer balances the input (cancels hum and radio junk before any amplifier sees it) and adds distortion that is stronger in the lows than in the highs, and it rolls off the ultra-highs. Transformerless designs can reach 100 kHz and be very quiet, but need well-balanced cables and mics to reject noise. Squire notes engineers tend to hear transformer pres as "warmer/thicker" and transformerless ones as "airy/open."
+
+**Why it matters for Santoyi DAR**
+- The preamp is the very first stage of the Santoyi sound card. Its character comes from three modelable things: how the gain is shared between stages (headroom), what the transformers do (low-frequency-heavy harmonics, top-end roll-off), and how distortion changes with level (2nd vs 3rd harmonic).
+- Luis's Scarlett 18i8 already has clean transformerless preamps, so an emulated "Santoyi preamp" stage would add the transformer and stage behaviour on top of a clean capture — the same idea as the tape stage.
+- Neve and API are the two big, different answers, which is why today's crossroads question is about them.
+
+**What to dig into next**
+- Tube preamp stages (Telefunken V72, UA 610) — the "tube stage design" lesson still to come.
+- How transformer saturation is modelled in software (core hysteresis, like tape hysteresis).
+- The Neve 1073 inductor EQ and the API 550 proportional-Q EQ (EQ circuits lesson).
+
+Sources (opened 2026-12-03):
+- AudioTechnology, "On The Bench: Microphone Preamps" (Rob Squire, 2008): https://www.audiotechnology.com/tutorials/on-the-bench-microphone-preamps
+- AMS Neve, "The History of the 1073": https://www.ams-neve.com/consoles/history-of-1073/
+- AMS Neve, "About Marinair": https://www.ams-neve.com/about-marinair/
+- Sound On Sound, API 312 review (Hugh Robjohns, Nov 2020): https://www.soundonsound.com/reviews/api-312
