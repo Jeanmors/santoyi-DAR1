@@ -2,6 +2,8 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-04 7:47 PM PT: Q13 DECIDED: A, render-ahead playback like REAPER (more tracks/effects fit; some plug-ins' timing can drift slightly). Luis: "Lock in a". Logged under Crossroads Decisions.
+- 2026-12-04 7:41 PM PT: Q13 (render-ahead vs fully live playback): Luis LEANING A, render-ahead like REAPER ("Hmm idk maybe A"); not locked in yet.
 - 2026-12-04 5:58 PM PT: Daily research run 3 filed. Lesson 3 (tube stage design) is in lessons.md. Research Log entry: Fostex B-16 service manual, Ampex 351 bias bulletin, TASCAM MS-16 spec sheet. Modern DAW entry: REAPER 7 and Logic Pro, plus Trends (Logic Pro 13, Fender Studio Pro 8, CLAP, Stable Audio, GCS Model 8). Knowledge base: sound-card map updated (preamp now LEADING: Neve 1073 style), new §9 tube stages and §10 transport servos. Top Picks: Input/preamp line added from the Q12 decision. New crossroads Q13 (render-ahead vs fully live processing), asked today.
 - 2026-12-03 6:55 PM PT: Q12 DECIDED: A, Neve 1073 style preamp for the Santoyi sound card input stage (logged under Crossroads Decisions).
 - 2026-12-03 6:00 PM PT: Daily research run 2 filed. Lesson 2 (preamp topology: Neve 1073 vs API 312, transformer vs transformerless) in lessons.md; Research Log entry (Fostex E-16 owner's manual, Albini/Electrical Audio tape machines, Neve 1073/Marinair history, API 312); modern DAW entry (Reason 12 rack, Pro Tools 2026.11) plus Trends (Cubase 16, Live 13 beta, VST 3.8 MIT / CLAP, Casetera tape plug-in) in research-modern-daws.md; new research-ui-design.md; two new Top Picks (Ampex ATR-102 mixdown deck, Studer A820 transport); crossroads Q12 (Neve vs API preamp) queued and asked; knowledge base map updated.
@@ -467,12 +469,13 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
    B) API 312 style — input transformer, one 2520 discrete op-amp, quad-filar output transformer; "fast, dynamic, a hint of low-level grit" (Sound On Sound measurements: 2nd harmonic at low levels, 3rd at high).
    Why it's a crossroads: both are among the most praised preamps ever made and use opposite topologies; no source opened today ranks one above the other on sound or fidelity, so no auto-pick.
 
-13. [ASKED 2026-12-04 6 PM run] [OPEN 2026-12-04] Playback processing in the DAR1 engine (research-modern-daws.md, 2026-12-04). Which would you like to roll with? Reply A or B.
+13. [DECIDED 2026-12-04 7:47 PM — A (render-ahead like REAPER), see Crossroads Decisions] [ASKED 2026-12-04 6 PM run] Playback processing in the DAR1 engine (research-modern-daws.md, 2026-12-04). Which would you like to roll with? Reply A or B.
    A) Work ahead (REAPER style): the engine quietly processes playback tracks a moment ahead of the playhead (REAPER's "Anticipative FX processing"). Cockos says this gives "industry-leading performance and multiprocessor utilization." The catch: a plug-in's sense of where the playhead is can drift unless the render-ahead is shortened or turned off (Synchro Arts, Dec 29, 2025).
    B) Everything live: every track is processed moment by moment in real time. Timing always lines up exactly, with no render-ahead offset; no source opened today gives a performance figure for this approach.
    Why it's a crossroads: no source opened today ranks one against the other on sound or fidelity. It's performance headroom against timing that always lines up, so there's no auto-pick.
 
 ### Crossroads Decisions (Luis's answers)
+- Q13 (2026-12-04 7:47 PM, Luis by text: "Lock in a", after leaning A at 7:41 PM): Playback processing = A) Work ahead like REAPER (render-ahead): more tracks and effects fit on the computer, but some plug-ins' timing can drift slightly.
 - Q12 (2026-12-03 6:55 PM, Luis by text: "A Neve"): Santoyi sound card INPUT/PREAMP stage = A) Neve 1073 style: warm and thick, stacked class-A stages with transformers.
 - 2026-12-02 7:08 PM (Luis in chat: "Yes"): BRAND SPELLING CONFIRMED: "Santoyi" with an I at the end.
 - 2026-12-02 6:21 PM (Luis in chat: "B"), Q11 UI polish app: B, AFFINITY (free Canva app, formerly Affinity Designer; https://www.affinity.studio/). Workflow: hand-draw, scan, then polish into vector in Affinity. Repo setup file repo-docs/SETUP.md (pushed to the repo as SETUP.md) prompts him to download it when opening the repo in Grok Build.
@@ -620,6 +623,8 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 
 - 2026-12-03 9:24 PM PT: daily notes save NOT completed — the GitHub push approval card expired unanswered, so nothing was pushed. Pending: notes.md push-log sync for 4eac7a8 (repo https://github.com/Jeanmors/santoyi-DAR1).
 - 2026-12-03 11:55 PM PT: daily notes save NOT completed — the GitHub push approval card expired unanswered, so nothing was pushed. Pending: notes.md (repo https://github.com/Jeanmors/santoyi-DAR1).
+- 2026-12-04 6:58 PM PT: commit 7a76b6d (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/7a76b6de4dc2aa70de0a2da4360e78eb4bed5347).
+
 ## Analog Research Log
 _Dated 2026-12-03. Inspiration sources only. Nothing plagiarized or copied from manuals, schematics, or blueprints. All observations synthesized in original wording from public archival descriptions, period reviews, and manufacturer design statements. No copyrighted material reproduced._
 
