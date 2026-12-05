@@ -74,3 +74,30 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **Plug-in formats** (Sonore blog, Oct 27, 2026): Steinberg moved the VST3 SDK to the MIT licence with VST 3.8 (Oct 2025; current 3.8.1, Aug 2026), no signed agreement needed; CLAP is at 1.2.10 (Jul 2026) with stable hosts Bitwig, REAPER, FL Studio and Studio One; Apple calls AUv2 "in maintenance mode" and Logic for iPad takes only AUv3; Rosetta stays through macOS 27. https://sonore.dev/blog/plugin-formats-clap-vst3-au-aax-lv2/
 - **Tape emulation** (Audio Plugin Guy, Oct 26, 2026): Carbon Fiber's free Casetera emulates cassette and studio tape with four formulations (Warm ferric, Classic chrome, Crisp, Ruin), Drive/Bias, Wear (crinkle, HF loss, stereo drift), separate Wow/Flutter/Hiss, a "Servo Locked" switch to remove transport pitch drift, and auto-gain; VST3/CLAP/AU. https://www.audiopluginguy.com/news-carbon-fiber-plugins-has-released-casetera-a-free-audio-plugin-that-emulates-compact-cassette-and-studio-tape/
 - Cross-release pattern (observation): three of four major November releases added built-in stem separation; two of them stress local/offline processing (Pro Tools explicitly).
+
+## 2026-12-04 — REAPER 7 and Logic Pro
+
+### REAPER 7 (Cockos)
+- Source: REAPER "About" page (official): https://www.reaper.fm/about.php
+- One version for hobbyists and pro studios. Full 60-day evaluation. Installer is about 20 MB. Cockos says it starts and loads fast, and almost everything can be done during playback or recording: adding or removing FX, editing, even editing other project tabs.
+- Engine: "native bridging and firewalling," meaning plug-ins can run separately to protect against and recover from crashes (compare Bitwig's sandbox and DAR1's Q10 decision B). Automatic plug-in delay compensation. Cockos claims "industry-leading performance and multiprocessor utilization."
+- Recording: the number of inputs is limited only by the hardware. Arm or disarm tracks without stopping. Tape-style varispeed record and playback. It can record to several disks at once for backup. Up to 128 channels per track.
+- Formats: VST, VST3, LV2, CLAP, AU (macOS), DX (Windows), JSFX. Thousands of assignable actions and scripting in Lua, EEL and Python. The look is customizable.
+- Known trade-off: REAPER's Anticipative FX processing renders ahead of the playhead, so a plug-in's playhead can drift from REAPER's. Fix: shorten the render-ahead time or turn the setting off (Preferences > Buffering) (Synchro Arts support article, Dec 29, 2025): https://synchroarts.zendesk.com/hc/en-us/articles/37327215247255-Reaper-s-playhead-and-my-plugin-s-playhead-are-offset
+
+### Logic Pro (Apple)
+- Macworld review of Logic Pro 11 (Jon L. Jacobi, Jun 17, 2024): https://www.macworld.com/article/2334703/logic-pro-for-mac-11-review.html. Praise: huge scope and $199.99 one-time price. Complaints: "complex" and an "occasionally clunky workflow." It describes Logic as "very much old-school in emulating the classic mixing console, recorders, and outboard," with a workflow aimed more at engineers than artists. The three user guides run to nearly 2,600 pages.
+- Sound On Sound review of Logic Pro 11.2 (John Walden, Aug 2025): https://www.soundonsound.com/reviews/apple-logic-pro-11-2. Flashback Capture saves a performance even when you weren't recording. Long faders in the Mixer. Stem Splitter goes up to six stems (Apple silicon only); separation quality is improved but still depends on how busy the mix is.
+- Apple's Logic Pro 11 release notes (https://support.apple.com/en-us/126835): the 11.2.1 and 11.2.2 point releases are mostly crash fixes (projects, Step Sequencer, Flex Time, the Surround Panner) and Audio Unit plug-in manager fixes.
+- Plug-in format: Logic loads only Audio Units. Apple's auval validation hides any plug-in that fails (Audio Tech Hub, Oct 4, 2026).
+
+### Cross-DAW facts (observations, not advice)
+- REAPER and Bitwig both separate plug-ins from the engine for crash safety. REAPER also renders ahead of the playhead for performance, which has a timing trade-off.
+- Reviewers' main complaint about Logic is the same one made about Ableton and Bitwig: complexity.
+
+## Trends — 2026-12-04 (dated sources opened today)
+- **Logic Pro 13** (Synth Anatomy, Nov 5, 2026: https://synthanatomy.com/category/music-tech-news/software/daw ; Mac Observer, Nov 6, 2026: https://www.macobserver.com/news/apple-rolls-out-creator-studio-updates-starting-with-logic-pro/): free update with a "Liquid Glass" redesign, a smart browser that includes Splice sounds, stem splitting of drums into kick, snare, hi-hat and cymbals, and an iPad as a multi-touch controller via Sidecar. The new AI assistant needs a subscription ($12.99/month or $129/year), Apple silicon and macOS 27; one-time buyers don't get it.
+- **Fender Studio Pro 8** (formerly Studio One; SoundSchooled, Sep 30, 2026: https://soundschooled.co.uk/blog/studio-one-is-now-fender-studio-pro): renamed Jan 13, 2026, with a new UI, Channel/Arrangement Overviews, audio-to-note conversion and Fender amp models. The SOS review it cites complains that the Channel Overview can't be resized, and that the rename cuts users off from almost 20 years of Studio One tutorials.
+- **CLAP plug-in format** (Audio Tech Hub, Oct 4, 2026: https://audiotechhub.com/blogs/music-production/au-vs-vst3-vs-clap-plugin-formats): MIT-licensed. Adds per-note modulation, keeps modulation separate from automation, and lets the host manage plug-in threads. Hosts that load it: Bitwig, REAPER, FL Studio 21.2+, Studio One 6.5+. Not yet: Logic, Live, Cubase, Pro Tools.
+- **AI generation workspaces** (Stability AI, Nov 4, 2026: https://stability.ai/guides/whats-new-in-stable-audio-november-2026-release-notes): Stable Audio added one workspace, "Generate" and "Sampler" apps, and a multitrack "Sessions" beta in Labs.
+- **Tape-machine DAWs** (Synth Anatomy listing, Jun 22, 2026): Gulf Coast Synthesis released GCS Model 8, a studio environment built around a reel-to-reel machine, for macOS, Windows and iPadOS.

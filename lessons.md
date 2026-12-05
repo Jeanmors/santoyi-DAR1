@@ -52,3 +52,27 @@ Sources (opened 2026-12-03):
 - AMS Neve, "The History of the 1073": https://www.ams-neve.com/consoles/history-of-1073/
 - AMS Neve, "About Marinair": https://www.ams-neve.com/about-marinair/
 - Sound On Sound, API 312 review (Hugh Robjohns, Nov 2020): https://www.soundonsound.com/reviews/api-312
+
+## 2026-12-04 — Lesson 3: Tube stage design (how a tube makes a signal bigger, and why it sounds the way it does)
+
+**Here's what I learned today**
+- A triode tube has three parts: a heated cathode that gives off electrons, a wire grid, and a plate that collects them. A small voltage wiggle on the grid controls a much bigger current to the plate. A resistor on the plate side turns that current change back into a bigger voltage wiggle. That's the "common-cathode gain stage," which the Valve Wizard calls the basic building block of every tube amp.
+- How much gain you get isn't just the tube. Rod Elliott (ESP) works it out for a 12AX7 (amplification factor about 100, internal resistance about 80k) with a 100k plate resistor feeding a 1M next stage: about 53x with the cathode resistor bypassed by a capacitor, but only about 24x when that resistor is left unbypassed, because it feeds some signal back against itself. And the next stage counts too: a tube's output is high-impedance (about 44k in his example), so whatever follows it pulls the gain down.
+- The myth that tubes are naturally clean is wrong (Elliott). They *sound* clean at normal levels because the signal is tiny next to the ~250 V supply (5 V is 1/50 of it). Early transistor gear ran on ~20 V, where 5 V is a quarter of the supply, so it ran closer to the edge.
+- Tubes roll off their own highs. A 12AX7 has 1.7 pF between grid and plate, but gain multiplies that (the "Miller effect"): at a gain of 53 it acts like 90 pF, and with the previous stage driving it, the top end is down 3 dB at about 36 kHz (Elliott). So more gain means less top end, unless you add feedback or use a different tube.
+- Tubes ran tape machines too. The Ampex 351 (1958) used a 12AU7A tube as its ~100 kHz erase/bias oscillator. To save money, Ampex swapped the 350's efficient toroidal transformer for an air-core one, and the 351 often can't push enough bias for later, hotter tapes. The known fix swaps in a 12BH7 (Fulltrack Productions bulletin, 2021).
+
+**Why it matters for Santoyi DAR**
+- A real-sounding tube stage in the Santoyi sound card is more than a "warmth" curve. It needs gain that depends on what comes after it, distortion that grows with level, and highs that drop as the gain goes up.
+- The Ampex 351 story shows that a machine and its tape go together: an oscillator built for 1958 tape struggles with later tape. That matters when building one default Santoyi tape sound (Q8): the modelled bias stage has to fit the tape it drives.
+- The SF-1A's LA-2A side is all tubes (12AX7, 12BH7, 6AQ5 per research-sf-1a-compressor.md), so this lesson is groundwork for it.
+
+**What to dig into next**
+- The cathode follower and transformer output stages (how tube gear drives long cables), using the UA 610 or Telefunken V72 as the example.
+- Transport mechanics: the capstan and reel servos in today's Fostex B-16 service manual (closed-loop tension control).
+- Wow and flutter: what the Fostex B-16's 0.06% and the TASCAM MS-16's 0.04% figures actually measure.
+
+Sources (opened 2026-12-04):
+- Rod Elliott (ESP), "Valves (Vacuum Tubes) - Biasing and Gain": https://sound-au.com/valves/bias-gain.html
+- The Valve Wizard, "The Common-Cathode, Triode Gain Stage": https://valvewizard.co.uk/gainstage.html
+- Fulltrack Productions, "Ampex 351 bias upgrade" service bulletin (rev 2, Jan 12, 2021): https://www.fulltrackproductions.com/service%20bulletins/REV%202%20Ampex%20351%20bias%20upgrade.pdf
