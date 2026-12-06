@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-05 8:04 PM PT: Q14 DECIDED: A, Studer-style feel (faster and clearer) for the one Santoyi default tape sound. Luis: "A". Logged under Crossroads Decisions.
 - 2026-12-05 5:50 PM PT: Daily research run 4 filed. Lesson 4 (LA-2A / optical compression) is in lessons.md. Research Log entry: TASCAM 38 service manual (TASCAM-branded, theory of operation + schematics, so criterion 3 is now met), MCI history (Jeep Harned) and JH-24 owner review, EMT 140 plate reverb setup article. Modern DAW entry: Cubase 15 and FL Studio 2025/2026, plus Trends (FL Studio 2026.2, agentic Gopher, dawm nightly, hardware-layout plug-in UIs). New top picks: compression character (LA-2A T4) and plate reverb (EMT 140). New crossroads Q14 (Studer-clear vs MCI-thick tape character), asked today. Knowledge base: sound-card map updated, §11–12 added.
 - 2026-12-04 7:47 PM PT: Q13 DECIDED: A, render-ahead playback like REAPER (more tracks/effects fit; some plug-ins' timing can drift slightly). Luis: "Lock in a". Logged under Crossroads Decisions.
 - 2026-12-04 7:41 PM PT: Q13 (render-ahead vs fully live playback): Luis LEANING A, render-ahead like REAPER ("Hmm idk maybe A"); not locked in yet.
@@ -477,12 +478,13 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
    B) Everything live: every track is processed moment by moment in real time. Timing always lines up exactly, with no render-ahead offset; no source opened today gives a performance figure for this approach.
    Why it's a crossroads: no source opened today ranks one against the other on sound or fidelity. It's performance headroom against timing that always lines up, so there's no auto-pick.
 
-14. [ASKED 2026-12-05 6 PM run] Character of the one Santoyi default tape sound (Q8: our own creation). Which direction would you like it to lean? Reply A or B.
+14. [DECIDED 2026-12-05 8:04 PM — A (Studer-style: faster and clearer), see Crossroads Decisions] [ASKED 2026-12-05 6 PM run] Character of the one Santoyi default tape sound (Q8: our own creation). Which direction would you like it to lean? Reply A or B.
    A) Studer-style (A80 / A800 / A820): faster and clearer. Albini's Electrical Audio calls the A820 "the high watermark of analog multitrack recorders" (already the transport/alignment top pick).
    B) MCI JH-24-style: thicker, with more low-end "grunt," plus the "grit and dirt" its owner likes at 15 ips. MCI pioneered the all-DC servo transport (Jeep Harned), and it was the affordable, serviceable pro alternative (The Audio Magazine, Nov 29, 2026).
    Why it's a crossroads: both are praised pro 2-inch machines with opposite sound characters. The only side-by-side opened today is one engineer's listening (Richard Alan Salz, TAM), and no source ranks one above the other on fidelity, so no auto-pick.
 
 ### Crossroads Decisions (Luis's answers)
+- Q14 (2026-12-05 8:04 PM, Luis by text: "A"): Feel of the one Santoyi default tape sound (Q8: our own creation) = A) Studer-style: faster and clearer (vs B, MCI JH-24-style: thicker, more low-end grunt).
 - Q13 (2026-12-04 7:47 PM, Luis by text: "Lock in a", after leaning A at 7:41 PM): Playback processing = A) Work ahead like REAPER (render-ahead): more tracks and effects fit on the computer, but some plug-ins' timing can drift slightly.
 - Q12 (2026-12-03 6:55 PM, Luis by text: "A Neve"): Santoyi sound card INPUT/PREAMP stage = A) Neve 1073 style: warm and thick, stacked class-A stages with transformers.
 - 2026-12-02 7:08 PM (Luis in chat: "Yes"): BRAND SPELLING CONFIRMED: "Santoyi" with an I at the end.
@@ -643,6 +645,7 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-04 7:47 PM PT: commit 652d18f (notes.md: Q13 decided A, render-ahead playback), https://github.com/Jeanmors/santoyi-DAR1/commit/652d18f13ffdf3f540e586c8c58b2c7e9ad7876c
 - 2026-12-04 8:35 PM PT: commit 31a5466 (notes.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/31a5466d9fc75df151ec8f04615f324a0cd51405).
 - 2026-12-05 5:55 PM PT: daily research run 4. Commit 763b40b (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/763b40b4f00f0d36af72532d39e8182db4baf191)
+- 2026-12-05 6:35 PM PT: commit ba21578 (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/ba21578d5014111821aa62f30ce7e31714ffcc76).
 
 ## Analog Research Log
 _Dated 2026-12-03. Inspiration sources only. Nothing plagiarized or copied from manuals, schematics, or blueprints. All observations synthesized in original wording from public archival descriptions, period reviews, and manufacturer design statements. No copyrighted material reproduced._
