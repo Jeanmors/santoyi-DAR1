@@ -76,3 +76,27 @@ Sources (opened 2026-12-04):
 - Rod Elliott (ESP), "Valves (Vacuum Tubes) - Biasing and Gain": https://sound-au.com/valves/bias-gain.html
 - The Valve Wizard, "The Common-Cathode, Triode Gain Stage": https://valvewizard.co.uk/gainstage.html
 - Fulltrack Productions, "Ampex 351 bias upgrade" service bulletin (rev 2, Jan 12, 2021): https://www.fulltrackproductions.com/service%20bulletins/REV%202%20Ampex%20351%20bias%20upgrade.pdf
+
+## 2026-12-05 — Lesson 4: LA-2A / optical compression (how a light bulb and a light sensor turn a voice down)
+
+**Here's what I learned today**
+- **The big idea is a little light inside a can.** The LA-2A's heart is the T4 cell: an electroluminescent (EL) panel, basically a night-light, sealed next to cadmium-sulfide photocells. The louder the signal, the brighter the panel glows. A photocell's resistance drops as the light gets brighter. In the LA-2A, that photocell is the bottom half of a voltage divider in the audio path, so lower resistance means less signal gets through. A loud note literally dims itself. It can never go fully silent, because the cell's resistance never reaches zero (UA LA-2A manual, Theory of Operation).
+- **It's a feedback compressor.** The signal that drives the light is taken *after* the gain reduction, so the box is always reacting to what it already turned down. The path: the Peak Reduction knob sets how hard the side-chain is driven (it's a fixed threshold, but side-chain gain moves where it kicks in). Then a 12AX7 tube boosts it, an optional pre-emphasis filter follows (a broadcast leftover, usually set flat for music), and a 6AQ5 tube drives the EL panel. The output stage is a 12AX7 voltage amp, then a 12BH7 cathode follower, then an output transformer. A second, hand-matched photocell lit by the same panel drives the gain-reduction meter (UA manual).
+- **Why it sounds "loving": the timing is built into the physics, not set by knobs.** The EL panel lit faster than the neon or incandescent bulbs earlier optical units used, so attack is quick (UA's history page gives about 10 ms on average). Release happens in two stages: roughly half the recovery takes 40–80 ms, and the rest can take seconds. The cell also has a *memory*: the longer and harder it was lit, the slower it lets go (UA manual; UA's history page gives about 60 ms for the first half, then 1 to 15 seconds). That's why long heavy compression leaves the meter crawling back to zero.
+- **Specs as printed in UA's reproduction manual:** 40 dB of gain, up to 40 dB of reduction, response ±0.1 dB from 30 Hz to 15 kHz, under 0.35% THD at +10 dBm, 600-ohm balanced in and out, a Limit/Compress switch that changes the curve (gentler, low ratio vs. a higher ratio), and two 12AX7A, one 12BH7A and one 6AQ5.
+- **The hard part is the cell.** Jim Lawrence built the idea out of his JPL optical-sensor work and his radio frustration with riding gain by hand. When UA reissued it in 1999, getting the photocell right meant going back to the original maker and its 1960s production methods. UA's DSP team says its modelling research is what finally explained how the T4 worked (UA history page).
+- **How engineers model an optical compressor (engineering paper):** Eichas and Zölzer (Helmut Schmidt University) measured an LED + photoresistor optocoupler (VTL5C2), took the circuit's static curve, and extracted attack and release times. They then built a digital model that multiplies the signal by a time-varying gain, adds a filter to match the frequency response, and tunes the parameters by iterative error minimization against the real device.
+
+**Why it matters for the Santoyi sound card**
+- The compression stage on the map is the SF-1A (Luis's LA-2A-rooted design). Today's facts say what an authentic emulation has to reproduce: a feedback loop, a light-driven gain element with two-stage release and memory, a tube make-up/output chain with a transformer, and a side-chain that can be voiced. None of it is a simple attack/release knob pair. That's exactly the "less gimmick, more substance" idea: two knobs, with the depth in the physics.
+- The photocell's memory is a *state* the engine has to carry from moment to moment. That makes it like tape's bias and hysteresis: the sound depends on what happened just before.
+
+**What you could dig into next**
+- The 1176 (FET, solid state), the LA-2A's sibling from the same company, for the contrast between optical and FET timing (UA's manual appendix covers both).
+- Measured T4 release curves at different reduction depths, as data for a model.
+- Console summing and EQ circuits (still open on the sound-card map), and the remaining core topics: transport mechanics, wow and flutter, tape saturation curves, and the head-to-output signal chain.
+
+**Sources (opened today)**
+- Universal Audio, "A History of the Teletronix LA-2A Leveling Amplifier" (updated Aug 14, 2025): https://help.uaudio.com/hc/en-us/articles/215779663-A-History-of-the-Teletronix-LA-2A-Leveling-Amplifier
+- Universal Audio, Model LA-2A Leveling Amplifier manual (reproduction unit; Theory of Operation, specifications): https://cdn.shopify.com/s/files/1/0024/2352/1341/files/Universal-Audio-LA-2A-Manual.pdf?v=1651847483
+- F. Eichas and U. Zölzer, "Modeling of an Optocoupler-Based Audio Dynamic Range Control Circuit" (Helmut Schmidt University): https://www.hsu-hh.de/ant/wp-content/uploads/sites/699/2017/10/Eichas-Modeling-of-an-optocoupler-based-audio-dynamic-range-control-circuit-99480W.pdf

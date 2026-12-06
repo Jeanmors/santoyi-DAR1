@@ -101,3 +101,29 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **CLAP plug-in format** (Audio Tech Hub, Oct 4, 2026: https://audiotechhub.com/blogs/music-production/au-vs-vst3-vs-clap-plugin-formats): MIT-licensed. Adds per-note modulation, keeps modulation separate from automation, and lets the host manage plug-in threads. Hosts that load it: Bitwig, REAPER, FL Studio 21.2+, Studio One 6.5+. Not yet: Logic, Live, Cubase, Pro Tools.
 - **AI generation workspaces** (Stability AI, Nov 4, 2026: https://stability.ai/guides/whats-new-in-stable-audio-november-2026-release-notes): Stable Audio added one workspace, "Generate" and "Sampler" apps, and a multitrack "Sessions" beta in Labs.
 - **Tape-machine DAWs** (Synth Anatomy listing, Jun 22, 2026): Gulf Coast Synthesis released GCS Model 8, a studio environment built around a reel-to-reel machine, for macOS, Windows and iPadOS.
+
+## 2026-12-05 — Cubase 15 (Steinberg) and FL Studio 2025/2026 (Image-Line)
+
+### Cubase 15 (Steinberg)
+- Source: MusicTech review by Clovis McEvoy (Jan 6, 2026; score 9/10): https://musictech.com/reviews/digital-audio-workstations/cubase-15-review/
+- Praise: a pro-level MIDI environment, solid stock instruments, a refreshed Score Editor that exports to Dorico, Drum Track sequencer with a new melodic mode, 11 Bitwig-inspired Modulators plus a JavaScript Mod Scripter, and audio recording/editing/mixing the reviewer calls "top-notch," from bedroom work to studio tracking with outboard gear. Expression Maps now take per-articulation delay compensation.
+- Complaints: "steep learning curve"; the reviewer says the breadth "can be overwhelming at first blush" and calls it "really not a beginner DAW." Stem separation lags third-party tools. Price: Pro $579, Artist $329, Elements $99.
+- Note: Cubase 16 (Nov 4, 2026) was logged under Trends on 2026-12-03.
+
+### FL Studio 2025 and 2026 (Image-Line)
+- Source: MusicTech review by Garling Wu (Jul 17, 2025; score 8/10): https://musictech.com/reviews/digital-audio-workstations/fl-studio-2025-review/
+- Praise: a unique sequencer-centred workflow, excellent piano roll and MIDI editing, a clean UI, strong stock plug-ins, and "free updates since 1998," meaning lifetime free updates with one purchase. Gopher, the built-in AI help chatbot, taught the reviewer the program fast, though its answers were slow.
+- Complaints: audio and MIDI recording are "unintuitive." Creating a recording channel is a manual process. During MIDI recording, nothing shows up in the Playlist, and finished clips sometimes land in odd places. The grid- and sequencing-first design steers users toward beat-based genres, and the reviewer found ambient or live-audio work "uninspiring at best."
+- FL Studio 2026 (official "What's new" page: https://www.image-line.com/fl-studio/release/2026): a rebuilt FLEX synth engine described as quicker to load and lighter on CPU, project backup to FL Cloud (500 MB free, "private, encrypted, and never used to train AI"), a Transmitter plugin that splits transient and sustain, and a Gopher that now acts inside the project (organizes tracks, sets levels, routes audio, writes scripts).
+
+### Cross-DAW facts (observations, not advice)
+- Same pattern as earlier entries: reviewers praise depth but name complexity or a steep learning curve as the main cost (Cubase), or say one workflow is favoured at the expense of recording (FL Studio).
+- Recording ergonomics is a real differentiator: FL Studio's weakest-rated area is getting audio in, which is the core act of a tape machine.
+
+
+## Trends — 2026-12-05 (dated sources opened today)
+- **FL Studio 2026.2** (rekkerd.org, Dec 4, 2026: https://rekkerd.org/fl-studio-2026-2-pitchhiker-pitch-correction-pressure-compressor-and-6-stem-separation/): real-time pitch correction (PitchHiker), a "Pressure" compressor with ten algorithms from transparent to analog-inspired plus adaptive attack/release, faster 6-stem separation, and up to 25 effects per mixer track (up from 10). Free under lifetime updates.
+- **Agentic in-DAW assistants** (Image-Line FL Studio 2026 page: https://www.image-line.com/fl-studio/release/2026): Gopher moved from answering questions to acting inside the project (adding a reverb, lowering a track by 6 dB, writing piano-roll scripts), with a stated no-data-collection, no-training policy.
+- **Small-team DAW shipping nightly** (dawm changelog, 0.1.1031 Nightly, Dec 5, 2026: https://dawm.studio/changelog): added punch-in/punch-out recording, MIDI loop overdub with record quantization, hot-swapping a device's preset during playback, and a 3-band multiband compressor. Weekly releases plus daily nightly notes.
+- **Hardware-layout plug-in UIs and character processors** (Audio Plugin Guy roundup, Dec 4, 2026: https://www.audiopluginguy.com/apg-news-roundup-drumfold-snipper-and-eva-instruments-plusone-fx-4-december-2026/): Waltner Musik's Drumfold has an interface "based on the layout of physical audio hardware"; fedDSP's BOROZ combines compression, saturation and tonal shaping in one character processor.
+- **Tape-machine market reference** (The Audio Magazine, Nov 29, 2026: https://www.theaudiomagazine.com/mci-jh-24-review/): a long-time owner's review of the MCI JH-24 multitrack (see Research Log 2026-12-05), showing that vintage tape machines still draw current editorial coverage.
