@@ -126,3 +126,28 @@ Sources (opened 2026-12-04):
 - Ampex Model 351 instruction manual (1959), tape transport and flutter-and-wow sections: https://www.worldradiohistory.com/Archive-Catalogs/Ampex/Ampex-351-Manual-1959.pdf
 - Wikipedia, "Wow and flutter measurement": https://en.wikipedia.org/wiki/Wow_&_flutter_measurement
 - Dr. Wang Hongwei (Virtins Technology), "Wow and Flutter Measurement using Multi-Instrument" (Rev 02, Sep 18, 2020; follows AES6-2008): https://www.virtins.com/doc/Wow-and-Flutter-Measurement-using-Multi-Instrument.pdf
+
+
+## 2026-12-07 — Lesson 6: Tape saturation curves (how tape "squashes" loud sounds, and how engineers measured it)
+
+**Here's what I learned today**
+- **Tape is a tiny magnet that remembers, but not in a straight line.** Each bit of oxide gets magnetised by the record head's field. Push it gently and it follows the music fairly closely. Push it hard and it runs out of room: the magnetisation flattens toward a ceiling (saturation). Physicists draw this as a **hysteresis loop**. The Jiles-Atherton model that Chowdhury uses describes it with five numbers: the saturation ceiling, the loop width (about the tape's coercivity), the shape of the curve, how much neighbouring magnetic domains pull on each other, and a reversible part (DAFx-19 paper).
+- **Bias is what makes the middle of that curve usable.** Without it, quiet signals near zero get stuck in a "dead zone." A strong, inaudible high tone (about 5× the music on Chowdhury's Sony TC-260, at 55 kHz) shakes the oxide so the music lands on the straighter part of the curve. Then a filter removes the bias before you hear it.
+- **The squash is symmetric, so it adds mostly odd harmonics, especially the 3rd.** That's why tape specs talk about **third-harmonic distortion**. Quantegy's 456 sheet shows 0.1% 3rd harmonic at the normal reference level, then **+12.3 dB more level before it reaches 3%**. That 3% point is the tape's **MOL (maximum output level)**, and 12.3 dB is its headroom above "0 VU." Some charts use 5% at 333 Hz instead, which is "the beginning of amplitude compression" (ES&T, 1983). Always check which percentage a sheet uses.
+- **Highs saturate differently, and bias pulls them the other way.** At 8 kHz you can't measure the 3rd harmonic (24 kHz is past what tape can hold), so testers push until the output simply stops getting louder. More bias gives more low-frequency headroom and less distortion, but **less high-frequency headroom**. Every machine's bias setting is a compromise (ES&T). That's the physics behind tape "softening" cymbals when it's hit hard.
+- **The play head adds its own treble losses, and they depend on speed.** Spacing loss, tape-thickness loss and head-gap loss all depend on wavelength (frequency ÷ tape speed). Halve the speed and the same treble behaves like it's twice as high (DAFx-19).
+
+**Why it matters for the Santoyi sound card**
+- The tape stage's "warmth" is this curve. A real model needs the curve (hysteresis), the bias, and the speed-dependent head losses as three separate parts, not one generic saturator.
+- Quantegy's numbers give DAR1 a real calibration target: reference level, 0.1% 3rd harmonic, about 12 dB to 3%. Those are measurable facts the default tape sound can be checked against, and tape-savvy engineers will recognise them.
+- The bias trade-off (low-end headroom vs. treble headroom) ties into your Q14 choice (Studer-style, faster and clearer). How it's calibrated decides how bright that default stays when it's pushed.
+
+**What you could dig into next**
+- The head-to-output signal chain: playback EQ curves (NAB vs IEC) and why they exist. It's the last missing core topic besides a full tape-head-physics lesson.
+- Transport mechanics as its own lesson (servos, tension arms), building on Lessons 5 and the B-16 / Ampex 351 notes.
+- EQ circuits: how the Pultec's passive coils and capacitors shape a curve, and why it needs a tube amp after it.
+
+**Sources (opened today)**
+- Jatin Chowdhury, "Real-Time Physical Modelling for Analog Tape Machines," DAFx-19: https://ccrma.stanford.edu/~jatin/420/tape/TapeModel_DAFx.pdf
+- Quantegy 456 Grand Master data sheet: https://cf3.zzounds.com/media/456-fb210d56c13d34d24e9929a48b4e9ac1.pdf
+- Electronic Servicing & Technology, Feb 1983, p. 45 (bias/performance curves): https://www.worldradiohistory.com/hd2/IDX-Service-&-Sales-IDX/Archive-PF-IDX/IDX/80s/EST-1983-02-OCR-Page-0045.pdf
