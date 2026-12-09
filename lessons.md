@@ -151,3 +151,18 @@ Sources (opened 2026-12-04):
 - Jatin Chowdhury, "Real-Time Physical Modelling for Analog Tape Machines," DAFx-19: https://ccrma.stanford.edu/~jatin/420/tape/TapeModel_DAFx.pdf
 - Quantegy 456 Grand Master data sheet: https://cf3.zzounds.com/media/456-fb210d56c13d34d24e9929a48b4e9ac1.pdf
 - Electronic Servicing & Technology, Feb 1983, p. 45 (bias/performance curves): https://www.worldradiohistory.com/hd2/IDX-Service-&-Sales-IDX/Archive-PF-IDX/IDX/80s/EST-1983-02-OCR-Page-0045.pdf
+
+## 2026-12-08 — Lesson 7: Tape head physics (why a playback head hears some notes better than others)
+
+**What I learned today.** A playback head is a tiny ring of magnetic metal with a very thin slit (the "gap") where it touches the tape. As tape slides past, the gap "sniffs" the little magnets on the tape and turns them into voltage in a coil. Four things decide what it hears:
+
+1. **Gap size vs. note size.** Each note is written on tape as a wave with a certain length; high notes are short waves, and faster tape makes every wave longer. If a wave gets as short as the gap, the plus and minus halves cancel inside the gap and that note vanishes. Studio playback gaps are about 100–200 millionths of an inch, so at 15 ips the loss is only about 1 dB around 36–40 kHz, way above hearing. Old 1950s record heads (used for overdub playback) had gaps up to 1000 millionths of an inch and went silent around 15 kHz, which is why makers shrank them in the mid-60s.
+2. **Distance.** The head is "nearsighted." Loss in dB is about 55 × distance ÷ wavelength, so a dirt speck 2.5 µm high costs about 5.5 dB at 15 kHz at 15 ips. The same rule means the deeper layers of oxide barely get heard, so thick tape loses highs at 6 dB per octave, with a curve shape a simple tone circuit can't exactly undo.
+3. **Head bumps.** Very low notes have waves inches long, longer than the head itself. They leak in from the sides and back, so the bass gets gentle bumps and dips. The bumps move up an octave if you double the speed, can't be calibrated away, and stack up each time you copy a tape (5 dB or more across a chain).
+4. **The coil itself.** The coil's voltage rises 6 dB per octave on its own (it reacts to how fast the magnetism changes), so the playback amp has to tilt that back down. The metal core wastes energy as swirling "eddy currents" at high frequencies, which is why heads are made of thin stacked layers (laminations).
+
+**Why it matters for DAR1 and the Santoyi sound card.** These four effects are a big part of what "tape sound" really is, alongside the saturation from Lesson 6. A faithful Santoyi default tape sound needs a head model with a high-end roll-off that depends on speed, the bass head bumps, and the playback EQ that flattens the coil's rise. It also explains features you already know from your E-16 and MT-8X: clean the heads (spacing loss) and use the right speed (gap loss and bump position). Whether to keep or flatten the head bump is today's crossroads question.
+
+**What you could dig into next.** How engineers measure head bumps with a sweep tone and an alignment tape; azimuth (head tilt) and how even a tiny tilt kills highs; and the playback amplifier right after the head (the head-to-output signal chain, one of the two lessons still needed).
+
+Sources: "Magnetic Recording and Playback," part 2, Magnetic Heads (https://gammaelectronics.xyz/sound-engineering_28b.html); earlier Lesson 1 and research-tape-degradation.md for head materials.

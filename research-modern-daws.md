@@ -174,3 +174,28 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **DAWVault** (KVR, Dec 7, 2026: https://www.kvraudio.com/news/matthewazega-releases-dawvault-70384): a local project manager and backup app across 11 DAWs, with incremental backups to up to 5 destinations (USB, NAS, S3/R2/B2, Google Cloud, Azure, SFTP), a missing-plug-in checker, and a web-server edition for listening to bounces on a phone over the local network.
 - **In-DAW cloud AI as "table stakes"** (MusicTech, Jul 15, 2026, link above): Studio Pro 8.1 builds Moises stem separation, stem generation and voice replacement into the DAW, with no export/upload round trip. The reviewer calls in-DAW AI features "already table stakes."
 - **3D hardware-style plug-in faces coming back** (Audiofanzine, Jan 22, 2026, link above): Studio Pro 8's built-in plug-ins moved back toward a realistic 3D look.
+
+## 2026-12-08 — Ableton Live 13 (public beta) and Tracktion Waveform 13
+
+### Ableton Live 13 (Ableton; public beta from Nov 10, 2026)
+- Sources: CDM hands-on by Peter Kirn (Nov 10, 2026): https://cdm.link/ableton-live-13-hands-on-whats-new/ ; MusicRadar by Matt Mullen (Nov 10, 2026): https://www.musicradar.com/music-tech/ableton-live-13-is-here-everything-you-need-to-know-about-lives-latest-update ; Bonedo beta test by Felix Klostermann (Nov 16, 2026): https://www.bonedo.de/artikel/ableton-live-13-beta-test-mehr-bewegung/
+- What's new: a Step Sequencer view for clips (8–128 steps, per-lane length, rate, direction and swing, per-step velocity/offset/length/repeat/pitch/chance), a new multi-model Drum Synth, multi-band and mid-side Racks with up to 32 reorderable macros (usable as buttons and modulators, custom mapping curves), Round Robin chains, Envelope Clips on Return tracks, Capture Automation (recover knob moves you just made, like MIDI Capture), Devices visible in the Mixer, and ARA 2 in the Arranger.
+- Tape-related: Looplet (Max for Live, Suite) is a four-playhead looper that MusicRadar describes as inspired by classic tape-looping techniques.
+- What reviewers praise: CDM calls the Drum Synth "deceptively simple" and the step sequencer "a terrific breakthrough"; MusicRadar says the sequencer has largely replaced the piano roll for their drum programming. Both note there is no AI anywhere in the release. Bonedo's pros: ARA 2, more macros, and a look that stayed the same.
+- What they complain about: CDM finds the reuse of the "Drum Synth" name confusing in the browser (Live already had a "DrumSynth") and wanted more sequencer direction options. MusicRadar calls the step sequencer "long overdue."
+
+### Tracktion Waveform Pro 13 / 13.5 (Tracktion)
+- Sources: MusicRadar review by Andy Jones (Aug 17, 2024): https://www.musicradar.com/reviews/tracktion-waveform-pro-13-review ; Sound On Sound news (Jul 10, 2025): https://www.soundonsound.com/news/tracktion-release-waveform-135
+- Workflow: a customisable panel-based UI; v13 adds a Clip Launcher (follow actions, action probability, performance recording) and a wavetable synth; 13.5 adds Gate/Toggle/Repeat launch modes, clip-level automation, and four colour-coded automation modes including classic Touch and Latch.
+- What reviewers praise: "great value, great features and a very slick workflow"; MusicRadar says Waveform integrates borrowed ideas "like it's been there from the start."
+- What they complain about: the basic $199 bundle comes with few instruments (MusicRadar). MusicRadar also calls it a "best of" compilation of other DAWs' features.
+
+### Cross-DAW facts (observations, not advice)
+- Two big releases in a row (Live 13 and Bitwig 6.2) add ARA 2, and both show devices or automation inside the mixer, continuing the "channel chain in one panel" pattern noted for Mixbus and Studio Pro.
+- Live 13 shipped with reviewers pointing out that it contains no AI features, while Studio Pro 8.1 and Bitwig 6.2 add stem separation; the industry is split.
+
+## Trends — 2026-12-08 (dated sources opened today)
+- **Bitwig Studio 6.2 public beta** (KVR, Dec 8, 2026: https://www.kvraudio.com/news/bitwig-studio-6-2-enters-public-beta-with-event-modulators-stem-separation-and-ara-2-70440): Event Modulators (each note or audio event carries its own modulation curve that moves with it), local offline six-stem separation via zplane (no credits or subscription), a Stems view in the Mixer, ARA 2, Track Presets, Wayland support on Linux. Release planned for early 2027.
+- **Ardour 9.10** (Ardour, Nov 10, 2026: https://bit.ly/37JgPsE): audio region waveforms can now redraw live as you drag the gain envelope (off by default), plus multi-lane automation dragging and MIDI editing fixes.
+- **Free tape-emulation wave** (Bedroom Producers Blog, Oct 26, 2026: https://bedroomproducersblog.com/2026/10/26/pulsar-audio-digitape/): Pulsar DigiTape revisits early-2000s tape-plugin sound; the same month brought TapeEngine (20 adjustable modules) and PortaTwin (a TASCAM Porta Two-style cassette channel strip with preamp and noise reduction).
+- **Analog Obsession TheMachine** (Production Expert, 2026, exact date not shown: https://www.production-expert.com/production-expert-1/analog-obsession-releases-themachine-a-free-tube-driven-tape-emulation): a free tube-driven tape plug-in with gain-compensated input, clean output, bias, wow and flutter, and 7.5/15 ips. The reviewer flags no 30 ips and no tape formulation, EQ standard or head-bump control as gaps for mastering.
