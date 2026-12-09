@@ -2,6 +2,7 @@
 Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas are Luis's own.
 
 ## Log
+- 2026-12-08 6:35 PM PT: Q16 DECIDED: B, flat low end like later mastering decks for the bass head bump in the one Santoyi default tape sound (bass stays the same through any number of bounces). Luis: "B". Logged under Crossroads Decisions.
 - 2026-12-08 5:51 PM PT: Daily research run 7 filed. Lesson 7 (tape head physics) is in lessons.md. Research Log entry: the "Magnetic Recording and Playback" heads chapter (gap, spacing and thickness losses, fringing, head bumps, inductive rise, eddy currents), spring reverb tanks (Accutronics 1978 technical document paraphrase; ESP's "Care and Feeding of Spring Reverb Tanks"), and the AMS Neve 1073 channel EQ. Modern DAW entry: Ableton Live 13 (public beta) and Tracktion Waveform 13, plus Trends (Bitwig 6.2 beta, Ardour 9.10, a wave of free tape-emulation plug-ins). New top picks: channel EQ (Neve 1073 EQ) and spring reverb (Accutronics Type 4). New crossroads Q16 (head bump) added and asked. GitHub push logged below.
 - 2026-12-08 12:35 PM PT: Luis said her remarks made him feel uninspired to continue the project by simply prompting, and asked for insight. He then said "Keep" (12:35 PM), so this stays in the notes.
 - 2026-12-08 12:34 PM PT: Luis, while working on DAR1, asked his girlfriend whether her dad (a software developer, into coding) would like his DAW. She said her dad still thinks Luis should use AI to teach him code: of course you can just prompt anything, but actually learning code is key. (Logged as Luis reported it; no bot input.)
@@ -500,12 +501,13 @@ Owner: Luis Santoyo. NOTE-TAKING ONLY — no input or advice on the idea. Ideas 
    B) Clean virtual-earth summing: tracks add as currents into a low-noise op-amp "virtual earth," which by design has no crosstalk or interaction between channels and adds no color. Rod Elliott (ESP) documents the catch: noise gain rises with every channel connected, which is why unused channels get switched off the bus.
    Why it's a crossroads: both are standard, documented designs. One is a praised character (A); the other is the cleanest by design (B). No source opened today ranks one above the other on fidelity, so no auto-pick.
 
-16. [ASKED 2026-12-08 6 PM run] Low-end "head bump" in the one Santoyi default tape sound (Lesson 7; Research Log 2026-12-08). Which would you like to emulate or roll with? Reply A or B.
+16. [DECIDED 2026-12-08 6:35 PM PT — B, flat low end like later mastering decks; see Crossroads Decisions] Low-end "head bump" in the one Santoyi default tape sound (Lesson 7; Research Log 2026-12-08). Which would you like to emulate or roll with? Reply A or B.
    A) Keep the classic head bump: the gentle low-end swells and dips a real 15 ips playback head makes because of its shape and size (they move up an octave when tape speed doubles). Authentic vintage character, but the bumps stack up every time a track is bounced or re-recorded (the heads chapter says the total can reach 5 dB or more over a chain of copies).
    B) Flat low end like later mastering decks: bumps held under about 1 dB (the chapter's figure for improved mastering heads at 15 ips), so the bass stays the same through any number of bounces.
    Why it's a crossroads: A is the authentic vintage character; B is the more accurate design. No source opened today ranks one above the other on sound, so no auto-pick.
 
 ### Crossroads Decisions (Luis's answers)
+- Q16 (2026-12-08 6:35 PM, Luis by text: "B"): Low-end "head bump" in the one Santoyi default tape sound = B) Flat low end like later mastering decks: bumps held under about 1 dB (the chapter's figure for improved mastering heads at 15 ips), so the bass stays the same through any number of bounces (vs A, keep the classic vintage head bump, which stacks up with each bounce).
 - Q15 (2026-12-08 12:31 PM, Luis by text: "A"): Santoyi sound card MIXER / SUMMING stage = A) Neve 80-series style summing: tracks add up through transformers and Neve's 1272 class-A line amplifiers, with gentle nonlinearity and "analog heft"; matches the Neve 1073 preamp chosen in Q12 (vs B, clean virtual-earth summing).
 - Q14 (2026-12-05 8:04 PM, Luis by text: "A"): Feel of the one Santoyi default tape sound (Q8: our own creation) = A) Studer-style: faster and clearer (vs B, MCI JH-24-style: thicker, more low-end grunt).
 - Q13 (2026-12-04 7:47 PM, Luis by text: "Lock in a", after leaning A at 7:41 PM): Playback processing = A) Work ahead like REAPER (render-ahead): more tracks and effects fit on the computer, but some plug-ins' timing can drift slightly.
@@ -701,6 +703,7 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-08 12:35 PM PT: commit 3242ce1 (notes.md: girlfriend's dad remark, and Luis's note about prompting, kept at his request), https://github.com/Jeanmors/santoyi-DAR1/commit/3242ce1d40633c1d264f5dbaef3b4d1cfcc10964
 - 2026-12-08 1:32 PM PT: commit befe20e (notes.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/befe20e546d94fc980427fb4b415485142f0dccb).
 - 2026-12-08 5:51 PM PT: daily research run 7. Commit 03f7134 (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/03f713438b37bf05678f6855694602d409c28c31)
+- 2026-12-08 6:33 PM PT: commit 7a11324 (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/7a11324d8f99a31793a61ffcbe7cdb5ae8ddb5f1).
 
 ## Analog Research Log
 _Dated 2026-12-03. Inspiration sources only. Nothing plagiarized or copied from manuals, schematics, or blueprints. All observations synthesized in original wording from public archival descriptions, period reviews, and manufacturer design statements. No copyrighted material reproduced._
