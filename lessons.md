@@ -166,3 +166,22 @@ Sources (opened 2026-12-04):
 **What you could dig into next.** How engineers measure head bumps with a sweep tone and an alignment tape; azimuth (head tilt) and how even a tiny tilt kills highs; and the playback amplifier right after the head (the head-to-output signal chain, one of the two lessons still needed).
 
 Sources: "Magnetic Recording and Playback," part 2, Magnetic Heads (https://gammaelectronics.xyz/sound-engineering_28b.html); earlier Lesson 1 and research-tape-degradation.md for head materials.
+
+## 2026-12-09 — Lesson 8: The signal chain from head to output (the playback amplifier and its "tone map")
+
+**What I learned today.** Once the playback head (Lesson 7) turns the tape's magnetism into electricity, the signal is tiny, about 1 millivolt at 1 kHz, so the first job is roughly 50 dB of quiet gain (about 300 times bigger). But the raw signal is also badly tilted, for two reasons:
+
+1. **The head is a "speed sensor."** Its voltage depends on how fast the magnetism changes, so every octave up comes out 6 dB louder. Over the whole 20 Hz–20 kHz range that's a 60 dB tilt (Burstein, *Audio*, 1976).
+2. **The tape loses treble when it's recorded.** Short waves partly cancel themselves on the tape. At 7½ ips that costs around 30 dB at 20 kHz; at 15 ips it's much less.
+
+So the playback amp is also a tone circuit. It mostly tilts things back down 6 dB per octave, but it stops tilting at set "corner" frequencies, and those corners are what a **tape EQ standard** pins down. Engineers write the corners as time constants in microseconds; corner frequency = 1 ÷ (2π × time constant):
+- **NAB (American):** 3,180 µs (50 Hz) for the bass plus 50 µs (3.18 kHz) for the treble, the same curve at 7½ and 15 ips.
+- **IEC/CCIR (European):** no bass corner, plus 35 µs (4.55 kHz) at 15 ips or 70 µs (2.27 kHz) at 7½ ips.
+
+Play an IEC tape through NAB playback and the bass comes out about 8 dB too heavy at 20 Hz, and the treble is off too (ESP, 2023). A pro machine like the Studer A80 has both standards built in on a switch. Its playback EQ networks sit inside the feedback loop of the amplifier chip, which is a neat way to get gain and tone shaping from the same stage. Alignment always goes in the same order: play a standard test tape and set up the playback side first (level, then head tilt or "azimuth," then EQ), and only then set up the record side so the whole loop comes out flat. That's the order in the A80 service manual's table of contents, and ESP describes the same method. After the EQ comes a line amplifier that drives the output at studio level.
+
+**Why it matters for DAR1 and the Santoyi sound card.** This is the last piece of the virtual tape path: head model (Lesson 7) → quiet gain → standard EQ curve → line output. Burstein says the curves were chosen to balance hiss against distortion, so the standard decides how the highs and lows are tilted going onto the virtual tape and coming back off it. That means it shapes where the tape squashes and where its hiss sits. Which standard the one Santoyi tape sound follows is today's crossroads question.
+
+**What you could dig into next.** Record pre-emphasis (the mirror image of today's curve, which pushes the treble harder into the tape); transport mechanics, the one core lesson still needed; and how an alignment tape's tones are used to check azimuth.
+
+Sources: Herman Burstein, "Understanding the NAB EQ Standard," *Audio*, April 1976 (http://gammaelectronics.xyz/audio_04-1976_nab.html); Rod Elliott, "Hi-Fi Tape Preamp (NAB/IEC Equalisation)," ESP Project 247, 2023/2024 (https://sound-au.com/project247.htm); Studer A80/VU Mk I service manual text, Internet Archive (https://archive.org/stream/studer_A80VU_MkI_Serv/A80VU_MkI_Serv_djvu.txt).
