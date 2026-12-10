@@ -722,6 +722,7 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-08 6:35 PM PT: commit 7c44ea7 (notes.md, knowledge-base.md: Q16 decided B, flat low end like later mastering decks), https://github.com/Jeanmors/santoyi-DAR1/commit/7c44ea778feb882baee1c8bd54e968713592fd01
 - 2026-12-08 7:34 PM PT: commit 9726a4b (notes.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/9726a4b073886123658481be1f613d8c5021d9d4).
 - 2026-12-09 5:56 PM PT: daily research run 8. Commit 689ad57 (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/689ad57736ea21bfa7616260d731905ed2f8c8da)
+- 2026-12-09 5:57 PM PT: commit 35f87fc (notes.md, knowledge-base.md: Q17 decided B, European IEC/CCIR), https://github.com/Jeanmors/santoyi-DAR1/commit/35f87fc738a9630253d35662c442c33d5043647f
 
 ## Analog Research Log
 _Dated 2026-12-03. Inspiration sources only. Nothing plagiarized or copied from manuals, schematics, or blueprints. All observations synthesized in original wording from public archival descriptions, period reviews, and manufacturer design statements. No copyrighted material reproduced._
