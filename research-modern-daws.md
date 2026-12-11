@@ -224,3 +224,30 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **Cantabile build 4410, new audio engine** (Cantabile community, Nov 23, 2026: https://community.cantabilesoftware.com/t/cantabile-4400-with-new-audio-engine-available-now/12403): a new execution planner, node clusterizer and scheduler, a lock-free real-time memory heap, awareness of performance vs efficiency CPU cores, about 95% less audio↔UI thread messaging, and a new sandbox mode (experimental).
 - **Past To Future "Zoo Tape"** (Audiofanzine, Dec 8, 2026: https://fr.audiofanzine.com/simulateur-de-bande-vinyle/past-to-future-reverbs/zoo-tape/news/a.play,n.83862.html): a stereo tape processor built from 12 neural captures of a real machine (two deck modes × three headroom settings × two channels, keeping the left/right hardware differences). It adds no artificial wow, flutter or hiss, and the UI marks which positions are captured vs modelled; $29.
 - **Past To Future "CSA-A77"** (DawCrash, Dec 1, 2026: https://www.dawcrash.com/2026/12/01/past-to-future-plugins-releases-csa-a77-two-track-tape-recorder/): a two-track reel-to-reel plug-in learned from the maker's own machine at 7½ and 15 ips, at normal and hot levels (frequency response and saturation).
+
+
+## 2026-12-10 — GCS Model 8 (Gulf Coast Synthesis) and Bitwig Studio 6 (Bitwig)
+
+### GCS Model 8 (Gulf Coast Synthesis) — tape-style DAW
+- Sources: Synth Anatomy (Jun 22, 2026): https://synthanatomy.com/2026/06/gcs-model-8-a-reel-to-reel-machine-based-studio-environment-for-mac-win-and-ipados.html ; Synth Magazine write-up of Espen Kraft's hands-on video (2026): https://synthmagazine.com/espen-krafts-model-8-tape-dreams-in-a-daw-nightmare/
+- What it is: a standalone 24-track "reel-to-reel machine-based studio environment" for macOS, Windows and iPadOS. The maker says it replicates the physics and sound of Ampex, 3M, TEAC and Otari machines, with adjustable wow, flutter, "stickiness" and head gap.
+- Engine/stability facts: the tape is held in RAM, so track count and tape length depend on memory. On standard 3–4 GB iPads it's typically 8 tracks for a 10-minute tape or 16 tracks for 5 minutes, and M-series iPads with 8 GB or more run all 24 tracks for 10–15 minutes. The developers advise testing your tape length and track count before buying.
+- Workflow: a channel strip per track (trim, 3-band EQ, two aux sends, pan, level), built-in effects (opto compressor, EQ, analog-style reverb) and instruments, third-party plug-ins (AUv3 on iPad), and write/read/latch automation with fader groups. $59.99 intro price (from $69.99) with a 10-day trial; iOS is free, with a $14.99 Pro unlock for saving, export and snapshots.
+- Praise: Espen Kraft gets "a clear Akai MG1212 sort of vibe" from the interface, likes the input-drive saturation, and says the missing undo and copy-paste push him to focus on song structure and decisions ("a great alternative to get some creativity and inspiration going").
+- Complaints/limits: Synth Anatomy says it is "not quite" a DAW because certain elements are missing. Kraft hits some latency while layering parts, and the piece frames it as a creative alternative, not a replacement for a main DAW (r/audioengineering undo complaints are already in research-reddit-tape-daws.md).
+
+### Bitwig Studio 6 (Bitwig) — follow-up to the 2026-12-02 Bitwig 5.x entry
+- Source: Sound On Sound review (2026): https://www.soundonsound.com/reviews/bitwig-studio-6
+- What's new: a visual refresh (darker greys, gradient fills on clip loops and automation curves), key-signature support in the editors and MIDI devices, and clip aliasing, where pasted "aliases" share one event pattern so an edit to one changes all of them (single track only; tagged with a small paperclip icon that SOS says is hard to see). Automation now lives in its own clips, one per automation type.
+- Praise: SOS calls the move of automation into clips "the winning feature," merging automation and modulation, and ends with "A recommended upgrade." Bitwig 6 was also voted Favorite DAW in the 2026 KVR Readers' Choice Awards (already in Top Picks).
+- Complaints: SOS's only listed con is "some minor restrictions when launching automation clips from MIDI controllers."
+
+### Cross-DAW facts (observations, not advice)
+- GCS Model 8, Tape 16 and DAR1 all use a fixed-track tape model. Model 8 and Tape 16 both expose wow and flutter as user knobs; DAR1's notes say movement comes only from head wear over time.
+- Model 8 keeps its whole tape in RAM, which ties track count times tape length to the device's memory. That's an engine trade-off reviewers point out on iPad.
+
+## Trends — 2026-12-10 (dated sources opened today)
+- **Omni build de4d8d0** (KVR, Dec 10, 2026: https://www.kvraudio.com/news/tomasz-gluc-updates-omni-to-build-de4d8d0-with-project-ear-composition-midi-effects-recording-calibrated-physical-models-and-control-surfaces-69775): this free Windows/Linux DAW adds an optional "Project Ear" key-and-chord listener (when it's off, nothing is computed and devices play bit-for-bit as before), composition MIDI effects including a live neural melody generator, and hot-reloading JavaScript control surfaces.
+- **Goodhertz v3.15 + Tupe Wow** (KVR, Nov 25, 2026: https://www.kvraudio.com/news/goodhertz-releases-tupe-wow-and-v3-15-update-with-new-tape-modes-for-tupe-70039): one plug-in for tube, tape and wow-and-flutter, with amounts up to 200% ("past its real-world behavior"), new "8 Track" 15/7.5 ips tape models, an "AC Power Frequency" control, and better performance at small buffer sizes.
+- **TapeSaturator 1.2.1** (notpumbaa.de, released Nov 14, 2026: https://notpumbaa.de/plugins/tapesaturator/): a free, open-source (AGPL-3.0) tape plug-in using Jiles-Atherton hysteresis at 4× oversampling, a 7.5/15 ips head-bump/bias-tilt EQ, and VU meters calibrated to 0 VU = −18 dBFS.
+- **Analog Obsession TheMachine** (Plugin Sphere, Nov 3, 2026: https://pluginsphere.com/analog-obsession-themachine-free-tape-saturation/): a free tube-tape emulation with 7.5/15 IPS, bias, noise and wow-and-flutter controls (VST3/AAX/AU).
