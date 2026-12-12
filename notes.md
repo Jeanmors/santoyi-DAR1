@@ -750,6 +750,8 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-09 6:34 PM PT: commit 925eb76 (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/925eb76484c018fe46b96ad0cfd72d400396025b).
 - 2026-12-10 5:55 PM PT: daily research run 9. Commit 524916e (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/524916e12f5101c166f21e4ef81e813225c82c80).
 - 2026-12-10 6:35 PM PT: commit 2e8719a (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/2e8719a4c89bbd0a14786dd3d31fcbe3638fc891).
+- 2026-12-11 5:53 PM PT: daily research run 10. Commit c8edce1 (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/c8edce106c779523cd4724b1ca09aa9ad3e61bb5).
+
 
 ## Analog Research Log
 _Dated 2026-12-03. Inspiration sources only. Nothing plagiarized or copied from manuals, schematics, or blueprints. All observations synthesized in original wording from public archival descriptions, period reviews, and manufacturer design statements. No copyrighted material reproduced._
