@@ -782,6 +782,7 @@ _(Daily entries appended below, tagged by area: Core Philosophy / UI / Technical
 - 2026-12-11 6:32 PM PT: commit 073a178 (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/073a1783fff46c96c9db50c7dfb97305084399e5).
 - 2026-12-12 5:54 PM PT: daily research run 11. Commit b28be2d (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/b28be2d8b2a1152ad60c1d7b7f3debde743c15d7).
 - 2026-12-12 6:30 PM PT: commit b705035 (notes.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/b705035087ad133c483989d9040bd052b3dce06a).
+- 2026-12-13 5:53 PM PT: daily research run 12. Commit 2196896 (notes.md, lessons.md, knowledge-base.md, research-modern-daws.md), https://github.com/Jeanmors/santoyi-DAR1 (https://github.com/Jeanmors/santoyi-DAR1/commit/2196896ecf996c26f4eccf4468810335a1b33e27). This line is local only until the next push.
 
 
 ## Analog Research Log
