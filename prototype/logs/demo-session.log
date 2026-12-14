@@ -1,0 +1,28 @@
+[load] state=STOP speed=30 ips pos=0.0 in (0.00 ft) counter=0.00 s  supply r=6.475 in 0.0 rpm  takeup r=2.250 in 0.0 rpm
+[demo] RECORD with nothing armed -> rejected: no track record-armed
+[wound] state=FAST FWD speed=30 ips pos=18007.5 in (1500.62 ft) counter=600.25 s  supply r=5.555 in 515.7 rpm  takeup r=4.016 in 713.4 rpm
+[demo] armed tracks 1-10; RECORD -> ok
+[recording] state=RECORD speed=30 ips pos=18307.5 in (1525.62 ft) counter=610.25 s  supply r=5.539 in 51.7 rpm  takeup r=4.039 in 70.9 rpm
+[rewound] state=STOP speed=30 ips pos=18066.7 in (1505.56 ft) counter=602.22 s  supply r=5.552 in 0.0 rpm  takeup r=4.020 in 0.0 rpm
+[demo] PLAY -> ok
+[playing] state=PLAY speed=30 ips pos=18156.7 in (1513.06 ft) counter=605.22 s  supply r=5.547 in 51.6 rpm  takeup r=4.027 in 71.1 rpm
+[demo] playback from tape: track 1 line-out peak 0.7079 (recorded at 0.7079), max |playback - original input| over 144000 samples = 0
+[demo] dropped writes 0, tape memory chunks in use 150
+snapshot written -> /workspace/santoyi-dar/prototype/snapshots/02-mid-play.png
+[load] state=STOP speed=30 ips pos=0.0 in (0.00 ft) counter=0.00 s  supply r=6.475 in 0.0 rpm  takeup r=2.250 in 0.0 rpm
+[demo] RECORD with nothing armed -> rejected: no track record-armed
+[wound] state=FAST FWD speed=30 ips pos=18007.5 in (1500.62 ft) counter=600.25 s  supply r=5.555 in 515.7 rpm  takeup r=4.016 in 713.4 rpm
+[demo] armed tracks 1-10; RECORD -> ok
+[recording] state=RECORD speed=30 ips pos=18187.5 in (1515.62 ft) counter=606.25 s  supply r=5.545 in 51.7 rpm  takeup r=4.029 in 71.1 rpm
+snapshot written -> /workspace/santoyi-dar/prototype/snapshots/03-mid-record.png
+[load] state=STOP speed=30 ips pos=0.0 in (0.00 ft) counter=0.00 s  supply r=4.847 in 0.0 rpm  takeup r=2.250 in 0.0 rpm
+[demo] RECORD with nothing armed -> rejected: no track record-armed
+[wound] state=FAST FWD speed=30 ips pos=18007.5 in (1500.62 ft) counter=600.25 s  supply r=3.526 in 812.6 rpm  takeup r=4.016 in 713.4 rpm
+[demo] armed tracks 1-10; RECORD -> ok
+[recording] state=RECORD speed=30 ips pos=18307.5 in (1525.62 ft) counter=610.25 s  supply r=3.499 in 81.9 rpm  takeup r=4.039 in 70.9 rpm
+[rewound] state=STOP speed=30 ips pos=18066.7 in (1505.56 ft) counter=602.22 s  supply r=3.520 in 0.0 rpm  takeup r=4.020 in 0.0 rpm
+[demo] PLAY -> ok
+[playing] state=PLAY speed=30 ips pos=18156.7 in (1513.06 ft) counter=605.22 s  supply r=3.513 in 81.6 rpm  takeup r=4.027 in 71.1 rpm
+[demo] playback from tape: track 1 line-out peak 0.7079 (recorded at 0.7079), max |playback - original input| over 144000 samples = 0
+[demo] dropped writes 0, tape memory chunks in use 150
+snapshot written -> /workspace/santoyi-dar/prototype/snapshots/04-10in-reel-mid-play.png
