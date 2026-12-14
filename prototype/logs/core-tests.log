@@ -1,0 +1,80 @@
+
+== Transport state machine ==
+  ok    t.state() == TransportState::Stopped
+  record with 0 armed tracks -> rejected: no track record-armed
+  ok    t.record (0) == CommandResult::RejectedNoArmedTrack
+  ok    t.state() == TransportState::Stopped
+  ok    t.record (1) == CommandResult::Ok
+  ok    t.state() == TransportState::Recording
+  after 2 s RECORD at 30 ips: position = 60.000 in
+  ok    std::abs (t.positionIn() - 60.0) < 1e-9
+  ok    t.state() == TransportState::Playing
+  ok    t.record (3) == CommandResult::Ok
+  ok    t.play() == CommandResult::Ok
+  ok    t.state() == TransportState::Playing
+  ok    t.setSpeed (TapeSpeed::Ips15) == CommandResult::RejectedSpeedWhileMoving
+  ok    t.fastForward() == CommandResult::Ok
+  record during FF -> rejected: transport is winding
+  ok    t.record (4) == CommandResult::RejectedWhileWinding
+  FF from PLAY (30 ips) after 0.5 s: v = 130.0 ips (ramping to 300)
+  ok    std::abs (t.velocityIps() - (30.0 + 0.5 * TapeTransport::kWindAccelIpss)) < 1e-9
+  ok    std::abs (t.velocityIps() - TapeTransport::kWindSpeedIps) < 1e-9
+  ok    t.rewind() == CommandResult::Ok
+  rewind runs to head of tape and stops: state=STOP pos=0.000
+  ok    t.state() == TransportState::Stopped
+  ok    t.positionIn() == 0.0
+  ok    t.setSpeed (TapeSpeed::Ips15) == CommandResult::Ok
+  ok    t.play() == CommandResult::Ok
+  ok    std::abs (t.positionIn() - 60.0) < 1e-9
+  ok    std::abs (t.counterSeconds() - 4.0) < 1e-9
+  ok    t.stop() == CommandResult::Ok
+  ok    t.velocityIps() == 0.0
+  ok    t.setSpeed (TapeSpeed::Ips30) == CommandResult::Ok
+  ok    t.play() == CommandResult::Ok
+  play to tail: state=STOP pos=30000.0 in (length 30000.0 in)
+  ok    t.state() == TransportState::Stopped
+  ok    t.positionIn() == t.tapeLengthIn()
+  ok    t.play() == CommandResult::RejectedAtEndOfTape
+
+== Reel physics: 10.5 in reel / 2500 ft, 2-inch tape, 0.0019 in thick, hub 4.50 in, 30 ips ==
+  run time 1000.0 s (16.67 min)
+  point       pos(ft) |   supply D supply rpm |   takeup D takeup rpm
+  start             0 |     9.69 in       59.1 |     4.50 in      127.3
+  middle         1250 |     7.56 in       75.8 |     7.56 in       75.8
+  end            2500 |     4.50 in      127.3 |     9.69 in       59.1
+
+== Reel physics: 10.5 in reel / 2500 ft, 2-inch tape, 0.0019 in thick, hub 4.50 in, 15 ips ==
+  run time 2000.0 s (33.33 min)
+  point       pos(ft) |   supply D supply rpm |   takeup D takeup rpm
+  start             0 |     9.69 in       29.6 |     4.50 in       63.7
+  middle         1250 |     7.56 in       37.9 |     7.56 in       37.9
+  end            2500 |     4.50 in       63.7 |     9.69 in       29.6
+
+== Reel physics: 14 in reel / 5000 ft, 2-inch tape, 0.0019 in thick, hub 4.50 in, 30 ips ==
+  run time 2000.0 s (33.33 min)
+  point       pos(ft) |   supply D supply rpm |   takeup D takeup rpm
+  start             0 |    12.95 in       44.2 |     4.50 in      127.3
+  middle         2500 |     9.69 in       59.1 |     9.69 in       59.1
+  end            5000 |     4.50 in      127.3 |    12.95 in       44.2
+
+== Physics checks ==
+  ok    full * 2 < s.flangeDiameterIn
+  ok    packRadiusIn (s14, s14.tapeLengthIn()) * 2 < s14.flangeDiameterIn
+  ok    std::abs (area - s.tapeLengthIn() * s.tapeThicknessIn) < 1e-9
+  supply reel turns over whole reel: model 1345.55, numeric 1345.55
+  ok    std::abs (t.supplyAngle() - ref) / ref < 1e-4
+  ok    std::abs (t.supplyAngle() - t.takeupAngle()) / ref < 1e-4
+
+== Tape store (in-memory 16-track tape) ==
+  ok    tape.readCell (3, 12345) == 0.0f
+  ok    exact
+  ok    tape.readCell (1, 1500) == 0.0f
+  ok    tape.readCell (2, 2050) == 0.25f
+  ok    exact
+  30-ips take read at 15 ips: output sample 2000 = -0.272011, original input sample 1000 = -0.272011
+  ok    tape.readAt (5, 200002.0 + 2000.0) == in[1000]
+  ok    std::abs (tape.readAt (5, 200002.0 + 2.0 * 999) - in[999]) < 1e-7
+  chunks in use: 9, dropped writes: 0
+  ok    tape.droppedWrites() == 0
+
+ALL TESTS PASSED (0 failures)
