@@ -23,6 +23,8 @@ Side paths:
 - **Tape care built into the machine.** Microprocessor-controlled spooling and tension sensing (A800) protect the tape. TEAC lifts tape off the heads in fast wind, with a cue lever to defeat that.
 
 ## 4. SANTOYI SOUND CARD — candidate-design map (leading historic designs per stage, with evidence)
+
+The ordered page, with holes left blank, is `sound-card.md` (2026-12-03). This table stays the evidence map.
 _Status key: LEADING = strongest evidence so far; CANDIDATE = documented, needs more research; OPEN = not researched yet. Evidence = where it's filed. The map is for emulation research only; final choices follow the Top Picks / Crossroads rules in notes.md._
 
 | Stage | Leading / candidate designs | Evidence so far | Status (2026-12-02) |

@@ -107,6 +107,13 @@ void runDemo (TapeMachineEngine& e, bool stopMidRecord)
     logState ("playing", e.transportSnapshot());
     std::printf ("[demo] playback from tape: track 1 line-out peak %.4f (recorded at %.4f), max |playback - original input| over %lld samples = %.3g\n",
                  pk, std::pow (10.0, -3.0 / 20.0), (long long) verifyCount, verifyErr);
+    e.setGain (0, 0.0f);
+    fillInput (true);
+    e.processBlock (inPtr.data(), nIn, outPtr.data(), nOut, block);
+    float silenced = 0.0f;
+    for (float s : out[0]) silenced = std::max (silenced, std::abs (s));
+    std::printf ("[demo] fader 1 at the bottom, track 1 line-out peak %.3g\n", silenced);
+    e.setGain (0, 1.0f);
     std::printf ("[demo] dropped writes %llu, tape memory chunks in use %d\n", (unsigned long long) e.droppedWrites(), e.tapeChunksInUse());
 }
 } // namespace
@@ -138,7 +145,7 @@ public:
     {
         if (path.isEmpty()) { std::fprintf (stderr, "--snapshot needs a file name\n"); return false; }
         MainComponent comp (false);
-        comp.setSize (1600, 1000);
+        comp.setSize (1360, 820);
         if (juce::JUCEApplication::getCommandLineParameterArray().contains ("--reel-10in"))
             comp.engine().loadReel (reel10in2500ft());
         if (demoPlay || demoRecord)
@@ -163,7 +170,7 @@ public:
             setUsingNativeTitleBar (true);
             setContentOwned (new MainComponent (true), true);
             setResizable (true, true);
-            setResizeLimits (1200, 800, 3000, 2000);
+            setResizeLimits (1200, 740, 3000, 1800);
             centreWithSize (getWidth(), getHeight());
             setVisible (true);
         }

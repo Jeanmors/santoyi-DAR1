@@ -42,13 +42,24 @@ FetchContent_MakeAvailable(JUCE)
 juce_add_gui_app(SantoyiDAR
     PRODUCT_NAME "Santoyi DAR"
     COMPANY_NAME "Santoyi"
-    VERSION 0.1.0)
+    VERSION 0.1.0
+    # His drawing. The build turns this into the macOS app icon.
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/Resources/AppIcon.png"
+    MICROPHONE_PERMISSION_ENABLED TRUE
+    MICROPHONE_PERMISSION_TEXT "Santoyi DAR records from the microphone.")
 
 target_sources(SantoyiDAR PRIVATE
     Source/Main.cpp
     Source/engine/TapeMachineEngine.cpp
     Source/ui/MachineView.cpp
     Source/ui/MainComponent.cpp)
+
+if(APPLE)
+    target_sources(SantoyiDAR PRIVATE Source/ui/MicPermission.mm)
+    target_link_libraries(SantoyiDAR PRIVATE "-framework AVFoundation")
+else()
+    target_sources(SantoyiDAR PRIVATE Source/ui/MicPermission.cpp)
+endif()
 
 target_compile_definitions(SantoyiDAR PRIVATE
     JUCE_WEB_BROWSER=0

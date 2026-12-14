@@ -109,6 +109,11 @@ void TapeTransport::quantizePosition (double gridIn) noexcept
         position_ = std::round (position_ / gridIn) * gridIn;
 }
 
+void TapeTransport::locate (double positionIn) noexcept
+{
+    position_ = std::clamp (positionIn, 0.0, tapeLengthIn());
+}
+
 void TapeTransport::advance (double dt) noexcept
 {
     if (dt <= 0.0)

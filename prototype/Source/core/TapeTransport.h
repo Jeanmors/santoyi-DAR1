@@ -55,6 +55,10 @@ public:
     // that playback lands exactly on recorded cells).
     void quantizePosition (double gridIn) noexcept;
 
+    // Jump to a tape position. The STOP key uses 0 so the track starts over.
+    // PAUSE uses stop() and leaves the position where it is.
+    void locate (double positionIn) noexcept;
+
     // ---- state ----
     TransportState state() const noexcept      { return state_; }
     TapeSpeed speed() const noexcept           { return speed_; }
