@@ -23,8 +23,6 @@ Side paths:
 - **Tape care built into the machine.** Microprocessor-controlled spooling and tension sensing (A800) protect the tape. TEAC lifts tape off the heads in fast wind, with a cue lever to defeat that.
 
 ## 4. SANTOYI SOUND CARD — candidate-design map (leading historic designs per stage, with evidence)
-
-The ordered page, with holes left blank, is `sound-card.md` (2026-12-03). This table stays the evidence map.
 _Status key: LEADING = strongest evidence so far; CANDIDATE = documented, needs more research; OPEN = not researched yet. Evidence = where it's filed. The map is for emulation research only; final choices follow the Top Picks / Crossroads rules in notes.md._
 
 | Stage | Leading / candidate designs | Evidence so far | Status (2026-12-02) |
@@ -67,6 +65,8 @@ _Status key: LEADING = strongest evidence so far; CANDIDATE = documented, needs 
 
 **Map changes 2026-12-13:** New row, Metering: the 1940 VU standard and the 1938 BBC PPM documented as CANDIDATES, with the choice queued as crossroads Q20; Studer A80 per-channel meter layout added as a design reference (§21). EQ: Q18 still open, re-asked today (waiting 2 days). Other rows unchanged.
 
+**Map changes 2026-12-14 (evening run):** Echo/reverb: chamber reverb added as a documented option (§22): Capitol-style purpose-built chambers (Rettinger, 1956) and Columbia 30th Street-style found chamber with tape pre-delay, queued as crossroads Q21, so no leader yet. Reference precedent noted under Mixer/summing and Tape saturation: UA LUNA builds Neve 80-series summing (fader taper, pan law, 1272 bus amps) and a Studer A800 path (Input/Sync/Repro) into the mixer itself rather than as plug-ins (research-modern-daws.md, 2026-12-14).
+
 ## 5. Modern DAW engine lessons (from research-modern-daws.md)
 - Bit-exact "neutral" paths matter. Ableton documents which operations change audio and which don't. DAR1 Prototype 0.1 already does bit-exact playback at 48 kHz.
 - Latency has two parts: the interface buffer and plug-in delay compensation. Both leading DAWs compensate automatically.
@@ -85,6 +85,7 @@ _Status key: LEADING = strongest evidence so far; CANDIDATE = documented, needs 
 - 2026-12-10 (day 9 of daily runs): Criterion 1: met. Criterion 2: NOW MET, 9 of 9 lesson topics (transport mechanics added as Lesson 9). Criterion 3: met (since 2026-12-05). Criterion 4: met. The knowledge base gives one signal-path and transport reference (§1–4, §17–18). **RESEARCH PHASE COMPLETE (2026-12-10).** Weekly Sunday prototype pushes start Sunday 2026-12-13; daily research continues at full depth.
 - 2026-12-11 (day 10 of daily runs): all four criteria remain met (research phase complete since 2026-12-10). Lesson 10 (EQ circuits) adds a topic beyond the nine core ones. Sunday prototype pushes start 2026-12-13, and research continues.
 - 2026-12-12 (day 11 of daily runs): All four criteria remain met (RESEARCH PHASE COMPLETE since 2026-12-10). Lesson 11 (tape noise reduction) goes beyond the nine core topics; knowledge base §20 added. Daily research continues under the never-ending mandate; Sunday prototype pushes begin 2026-12-13.
+- 2026-12-14 (day 13 of daily runs): All four criteria remain met (RESEARCH PHASE COMPLETE since 2026-12-10). Lesson 13 (echo chambers and Sabine's reverberation law) covers the analog echo/reverb study topic as its own lesson; knowledge base §22 added. No Sunday prototype push has happened yet (per the 2026-12-14 9:02 AM log). Research continues daily.
 
 ## 7. Preamp topology (added 2026-12-03, from Lesson 2)
 - Three families: (1) fixed-gain amp plus input pads (old broadcast; constant noise floor); (2) Neve-style stacked class-A stages switched by a multi-pole gain switch so each stage stays in its sweet spot and whole stages drop out at low gain; (3) single op-amp with variable negative feedback (API 2520, Quad Eight AM10), where noise falls with gain.
@@ -185,3 +186,10 @@ _Status key: LEADING = strongest evidence so far; CANDIDATE = documented, needs 
 - **PPM specification to reproduce (synthesis).** Fast-charge/slow-release detector: about 4 ms charge in BBC terms (ESP: 5 ms integration, a 10 ms burst reading 1 dB low), with a slow, eye-friendly fall (BBC 1938: 26 dB in 2–3 s; ESP: 20 dB in about 1.5 s). The BBC's justification: overloads shorter than about 10 ms were inaudible, so the meter shouldn't chase them.
 - **Design language.** BBC: black face, white pointer and lettering, marks only every 4 dB, matched to 2 dB fader steps, chosen to cut eye strain. Bell Labs: two scale faces (VU-first or percent-first) on the same movement. Studer A80: one track, one plug-in amplifier card, one VU meter, with alignment trims on the front panel. Pro Tools (SOS): one global meter type for tracks, with master faders allowed their own type, peak-hold of none / 3 s / infinite, and no LUFS option in its track meters.
 - **Calibration chain.** A meter only means something when 0 is tied to the tape: 0 VU = +4 dBm electrically (1940) and, on a calibrated machine, to a reference flux (for example Dolby Level, 185 nWb/m, §20). The software meter, the virtual tape's saturation curve (§15) and the calibration screw all have to share one reference.
+
+## 22. Echo chambers and reverberation physics (added 2026-12-14, from Lesson 13 and the SOS chambers / Putnam AES / Abbey Road / Sabine research)
+- **The governing law (Sabine, 1900).** Decay time rises with room volume and falls with total absorption: (a + x)t = k with k proportional to volume (k = .171V in his experiments). A chamber is long-tailed because it is hard-surfaced (lacquered concrete, tile) with little absorption; a software chamber's "size" and "decay" controls map directly onto these two quantities.
+- **The chain to emulate (synthesis).** send → (optional tape pre-delay, record-to-play head gap at 15 ips) → loudspeaker → room → microphone → (optional second tape machine) → return. Speaker and mic choice gave each Capitol chamber its own color (RCA 44 ribbons and Altec Voice of the Theatre originally), so the transducers are part of the sound, not just the room.
+- **Room geometry.** No parallel surfaces (Capitol; trapezoidal plans and irregular ceilings) avoids flutter echo and gives a smoother decay; hard reflectors inside the room (Abbey Road's pillars) add density. Capitol: about 2,000 cubic feet, up to about 5 s; Rettinger/Shipman patented Freon filling (US 2,986,228) to make a small chamber act 27 times larger.
+- **Operating philosophy.** Per-mic sends with one set return (Columbia), set once and left alone ("That's the way we left it — and we never changed it"). The chamber was a fixed studio resource with a known character, matching DAR1's set-once calibration ethos (§20, §21).
+- **History anchors.** Putnam's 1947 washroom chamber for "Peg O' My Heart" (Universal Recording, Chicago; SOS: among the earliest documented deliberate uses of artificial reverb), Columbia 30th Street (the studio behind Kind Of Blue and Time Out), Capitol Tower (1956; Sinatra, Nat King Cole, the Beach Boys), Abbey Road Studio Two (mid-1950s; the Beatles, Pink Floyd). The chamber character choice is crossroads Q21.
