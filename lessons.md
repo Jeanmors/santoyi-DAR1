@@ -289,3 +289,24 @@ Sources: H. A. Chinn, D. K. Gannett and R. M. Morris, "A New Standard Volume Ind
 **What you could dig into next.** How each surface material absorbs different pitches differently (Sabine measured coefficients for many materials, which is why chambers sound darker or brighter); how a speaker and mic are placed in a chamber to avoid the direct sound; and the 1960s math that first faked a room with delays in a computer (the bridge from chambers to digital reverb).
 
 Sources: Jason O'Bryan, "The Golden Age Of Reverb Chambers," *Sound On Sound*, September 2025 (https://www.soundonsound.com/techniques/golden-age-reverb-chambers); "An Afternoon with Bill Putnam," *J. Audio Eng. Soc.* 37:9, September 1989 (https://aes.org/wp-content/uploads/2025/03/afternoon_putnam.pdf); Abbey Road Studios, "Studio Two Echo Chamber #GearThatMadeUs," 13 Jan 2022 (https://www.abbeyroad.com/news/studio-two-echo-chamber-gearthatmadeus-3114); Sam Inglis, "Inside The Abbey Road Reverb Chamber," *Sound On Sound*, November 2022 (https://www.soundonsound.com/techniques/inside-abbey-road-reverb-chamber); Wallace Clement Sabine, *Collected Papers on Acoustics*, 1922 (https://archive.org/details/collectedpaperso00sabi).
+
+
+## 2026-12-15 — Lesson 14: Audio transformers (why a lump of iron in the signal path changes the sound)
+
+**What I learned today**
+
+A transformer is two coils of wire wound on one iron core, with no wire connecting them. The audio in the first coil makes a magnetic field in the core, and that field makes the same audio appear in the second coil. The ratio of turns sets the voltage: Whitlock's Jensen chapter shows a 1:5 microphone input transformer making a 150-ohm microphone look like a 3.7 k-ohm source to the amplifier, which is the impedance where that amplifier is quietest. So the transformer gives "free" gain with almost no added hiss. It also only responds to the difference between the two wires of a balanced line, so hum that lands equally on both wires gets rejected, helped by a grounded copper "Faraday shield" between the coils.
+
+The iron is where the character comes from. Iron has magnetic memory (hysteresis) and a limit to how much magnetism it can hold (saturation). Sound On Sound (Hugh Robjohns, 2010) sums it up: hysteresis colors quiet signals, saturation colors loud ones, the effect is always strongest in the low frequencies, and it is mostly third-harmonic distortion. Whitlock's chapter names the usual core metals: M6 steel (6% silicon), and nickel-iron alloys with 49% or 84% nickel. High-nickel cores have the least hysteresis distortion but saturate sooner and cost much more. Steel is cheap and gives more distortion. His measurements show the distortion falls quickly as frequency rises, and it depends heavily on what drives the transformer: with a very stiff (low-impedance) source, the core's distortion is almost "shorted out."
+
+The top of the frequency range is set by stray parts: leakage inductance and the tiny capacitance between windings. Load a transformer wrong and it rings on a square wave. Deane Jensen (founded Jensen Transformers in 1974) wrote his own circuit-analysis program, COMTRAN, on HP calculators and redesigned his transformers to behave like a Bessel filter, which has virtually no ringing or overshoot. Robjohns notes that 10 or more transformers in one signal path was common in the 1960s and '70s.
+
+**Why it matters for DAR1**
+
+The "sound of iron" isn't one fixed curve. It changes with level (hysteresis when quiet, saturation when loud), with pitch (mostly lows), and with whatever is driving it and loading it. An authentic Santoyi sound card transformer stage has to model all three, and the chain matters too: a vintage path stacked many transformers, each adding a little.
+
+**What you could dig into next**
+
+How the tape itself has the same hysteresis loop as a transformer core (and why bias tames it); the Neve 1073's Marinair input and output pair in detail; and why later consoles went transformerless.
+
+Sources: Bill Whitlock, "Audio Transformers" (Jensen; Handbook for Sound Engineers, ch. 11) https://artistrelations.com/a/audio_edu/audio_xformers.pdf · Hugh Robjohns, "Analogue Warmth," Sound On Sound, Feb 2010 https://www.soundonsound.com/techniques/analogue-warmth · "Building A Legacy: The Story Of Jensen Transformers," ProSoundWeb / Pro Audio Encyclopedia https://proaudioencyclopedia.com/building-a-legacy-the-story-of-jensen-transformers/ · "How an Output Transformer Causes Distortion, Parts 1 & 2" (period magazine article, PEARL archive) https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_06/Sec_26/1621_OT_Xfrmr_Distortion.pdf

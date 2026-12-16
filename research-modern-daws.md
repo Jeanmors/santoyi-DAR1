@@ -355,3 +355,28 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **Reason 14.2.0 (Dec 14, 2026)** (https://help.reasonstudios.com/hc/en-us/articles/36240294169874-Reason-14-2-0-released): Bus Folders and macOS System Audio as an input/output device.
 - **LUNA Builder SDK (LUNA 3.1.2, Nov 19, 2026)** (https://help.uaudio.com/hc/en-us/articles/360041532452-LUNA-Release-Notes): a DAW opening its engine to web-based add-ons under an open-source Apache 2.0 SDK, with a community add-on browser.
 - **Modbap Tape Theory (Dec 10, 2026)** (https://news.hummingbirdmedia.com/modbap-launches-tape-theory-tape-emulation-plug-in): one TAPE knob ties transport speed and tape tension together, so turning it moves from stable playback to pitch wander, softer highs "as the head falls out of alignment," and more dropouts, creases and snags; $29.99 intro.
+
+
+## 2026-12-15 — Cubase 16 (Steinberg) and Bitwig Studio 6.2 public beta (Bitwig)
+
+### Cubase 16 (Steinberg) — follow-up to the 2026-12-05 Cubase 15 entry
+- Source: Steinberg, "Cubase 16 Release Notes" (16.0.0, Nov 4, 2026): https://www.steinberg.net/cubase/release-notes/16/
+- Audio engine: **Extended ASIO-Guard** adds processing levels that raise the pre-processing buffer from a previous maximum of about 100 ms to up to 280 ms, for playback stability in heavy sessions (more audio processed ahead of time).
+- Workflow: Instrument Stacks (several instruments layered on one playable track with key/velocity ranges), a redesigned searchable, non-modal Settings workspace, Ableton Link, expanded MIDI 2.0 support, a contextual Quick Help system being rolled out gradually, a redesigned Tempo Detection workflow, six-part zplane stem separation, new spectral AudioWarp modes, DrumChain and VocalTouch effects, Omnivocal Basic vocal synthesis and Waves Illugen sample-generation integration.
+- What users complain about (Steinberg forum threads opened): "Cubase 16 numerous crashes!" (Nov 22, 2026) has one user reverting to Cubase 15, while several other users report Cubase 16 running well and point to third-party plug-ins and setups; a tempo-detection issue is mentioned as still waiting on a fix. "Cubase 16.0.05 MAC OS 26.1 crashing every 20 min" (Dec 3–7, 2026): a Steinberg staff member confirmed from the crash report that it happens while drawing the track-drag indicator line, called it "a bug on our side," and gave a workaround of disabling GPU acceleration in Preferences. Links: https://forums.steinberg.net/t/cubase-16-numerous-crashes/1046918 ; https://forums.steinberg.net/t/cubase-16-0-05-mac-os-26-1-crashing-every-20-min/1047788
+
+### Bitwig Studio 6.2 public beta (Bitwig) — follow-up to the 2026-12-10 Bitwig Studio 6 entry
+- Source: Synthtopia, "Bitwig Studio 6.2 Enters Public Beta With Event Modulators, Stem Separation & ARA 2" (Dec 9, 2026): https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/
+- New: Event Modulators (individual notes and audio events modulate parameters and the modulation travels with the clip when moved or copied); offline zplane stem separation into up to six parts with no internet, credits or subscription; a Stems Mixer view and export by stem; ARA 2 plug-ins applied directly to Arranger clips; Track Presets that save device chains plus timeline content; Linux Wayland support. Full release planned for early 2027.
+
+### Cross-DAW facts (observations, not advice)
+- Six-stem local separation powered by zplane now appears in both Cubase 16 and Bitwig 6.2 (and Cubasis 3.9 on mobile).
+- Cubase's answer to heavy sessions is a deeper look-ahead buffer (up to 280 ms), the same family of idea as REAPER's render-ahead that Luis chose in Q13.
+- A GPU-accelerated UI can introduce its own crash class separate from the audio engine (Cubase 16 on macOS, Dec 2026).
+
+## Trends — 2026-12-15 (dated sources opened today)
+- **Cubase 16 Extended ASIO-Guard (Nov 4, 2026)** (https://www.steinberg.net/cubase/release-notes/16/): pre-processing buffer up to 280 ms, up from about 100 ms.
+- **Bitwig Studio 6.2 public beta (Dec 9, 2026)** (https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/): modulation attached to individual notes and audio events, plus fully offline stem separation.
+- **CLAP spreads (Dec 8, 2026)** (https://sonictoolz.com/clap-plugin-format-melda-dune/): MeldaProduction's free v18 adds CLAP to its whole catalog (and native Windows on ARM); Synapse DUNE 3.7 adds CLAP the same day.
+- **Cubasis 3.9 (Dec 15, 2026)** (https://forums.steinberg.net/t/cubasis-3-9-for-ios-and-android-is-available-now/1048743): Steinberg's mobile DAW adds the Magneto tape saturation effect and six-stem separation on iOS and Android.
+- **Weekly roundup (Dec 12, 2026)** (https://daw-library.com/en/weekly-daw-roundup-cubase-16-ableton-live-13-beta-fl-studio-2026-2-bitwig-studio-6-2-beta.htm): Ableton Live 13 public beta lists ARA 2, a Step Sequencer and Capture Automation; FL Studio 2026.2 raises mixer slots to 25 effects per track.
