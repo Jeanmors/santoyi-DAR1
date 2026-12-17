@@ -310,3 +310,23 @@ The "sound of iron" isn't one fixed curve. It changes with level (hysteresis whe
 How the tape itself has the same hysteresis loop as a transformer core (and why bias tames it); the Neve 1073's Marinair input and output pair in detail; and why later consoles went transformerless.
 
 Sources: Bill Whitlock, "Audio Transformers" (Jensen; Handbook for Sound Engineers, ch. 11) https://artistrelations.com/a/audio_edu/audio_xformers.pdf · Hugh Robjohns, "Analogue Warmth," Sound On Sound, Feb 2010 https://www.soundonsound.com/techniques/analogue-warmth · "Building A Legacy: The Story Of Jensen Transformers," ProSoundWeb / Pro Audio Encyclopedia https://proaudioencyclopedia.com/building-a-legacy-the-story-of-jensen-transformers/ · "How an Output Transformer Causes Distortion, Parts 1 & 2" (period magazine article, PEARL archive) https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_06/Sec_26/1621_OT_Xfrmr_Distortion.pdf
+
+## 2026-12-16 — Lesson 15: Plate reverb (how a big sheet of steel became the studio's echo room)
+
+**What I learned today**
+
+In 1957 the German company EMT released the Model 140, developed by Dr. Walter Kuhl at the Institute for Broadcast Technology in Hamburg (Mix, 2006). It's a sheet of steel about 1 × 2 metres and only half a millimetre thick, hung by springs inside a frame in a heavy wooden case. A speaker-style driver in the middle shakes the sheet with the signal from an effect send, and pickups mounted away from the centre turn the sheet's vibration back into audio. There's only one real control: a damping panel (a porous board) that moves closer to the plate or further away. Closer means a shorter decay. In 1961 the 140S added a second pickup for stereo.
+
+The physics is what makes it special. Sound in a plate travels as bending waves, and their speed rises with the square root of the frequency (Leif Ryden, Audio Amateur 1987, summarising Kuhl). Low notes crawl and high notes race. That has two big effects. First, the slow lows make a small sheet act like a much bigger space at the bottom end, and the plate has the same density of resonances at every pitch, so it is actually a better low-frequency reverberator than a small echo chamber. Second, the sound is "instant": no build-up, full density right away. Sean Costello (Valhalla DSP) adds that a real EMT 140 is fairly dark (under 1 second of decay at 10 kHz whatever the damper setting), and that because the two pickups sit at different distances from the driver, low frequencies reach left and right more than 10 ms apart. That's where the plate's stereo depth comes from.
+
+Its weak spot is a slight metallic colour in the mids. Kuhl measured that at 1 kHz the ear needs about 3.2 resonances per hertz to hear no colour, and the 140 has about 1.3. More resonances need a bigger or thinner sheet, and steel couldn't go either way. So in 1971 EMT built the 240: a gold foil only 0.02 mm thick and about 30 × 30 cm, with more than twice the resonance density and no audible colouration, in a double-isolated box you could set right beside the monitors (Ryden; Vintage Digital). Even so, the 240 never replaced the 140, because many engineers preferred the bigger, richer steel sound.
+
+**Why it matters for DAR1**
+
+A plate reverb isn't a small room. To sound authentic, an emulation has to copy a sheet's behaviour: wave speed that changes with pitch, the same resonance density at every pitch, instant onset, a dark top end, and stereo that comes from where the pickups sit. The one-knob control (damping) also fits a tape-machine panel. And the 140 vs 240 story is the same pattern seen with transformers and EQ: the most loved sound versus the more accurate design (today's crossroads entry, Q23).
+
+**What you could dig into next**
+
+Stefan Bilbao's 2006 physical model of plate reverb (simulating the sheet itself); how the damping panel shapes decay differently at each frequency (Ryden's Fig. 2); and the EMT 250 (1976), Barry Blesser's first commercial digital reverb, which EMT built after the plates.
+
+Sources: Mix Staff, "1957 EMT Model 140 Plate Reverb," Mix, Sep 1, 2006 https://www.mixonline.com/technology/1957-emt-model-140-plate-reverb-383592 · Leif Ryden, "Plate Reverberation Theory," Audio Amateur 2/1987 (citing Kuhl 1958) https://gammaelectronics.xyz/aa_1987-02_plate.html · Sean Costello, "The Physics and Psychophysics of Plates," Valhalla DSP (2015, updated 2025) https://valhalladsp.com/2015/11/08/the-physics-and-psychophysics-of-plates/ · "The Brilliant EMT 240 Reverb Foil from 1971," Vintage Digital https://www.vintagedigital.com.au/emt-240-reverb-foil/ · Universal Audio, "Origins of EMT Reverb" https://www.uaudio.com/blogs/ua/emt-reverb-history

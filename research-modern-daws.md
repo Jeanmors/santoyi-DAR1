@@ -380,3 +380,32 @@ _Purpose: Luis's quality bar (2026-12-02, 5:43–5:45 PM) is that DAR1 should be
 - **CLAP spreads (Dec 8, 2026)** (https://sonictoolz.com/clap-plugin-format-melda-dune/): MeldaProduction's free v18 adds CLAP to its whole catalog (and native Windows on ARM); Synapse DUNE 3.7 adds CLAP the same day.
 - **Cubasis 3.9 (Dec 15, 2026)** (https://forums.steinberg.net/t/cubasis-3-9-for-ios-and-android-is-available-now/1048743): Steinberg's mobile DAW adds the Magneto tape saturation effect and six-stem separation on iOS and Android.
 - **Weekly roundup (Dec 12, 2026)** (https://daw-library.com/en/weekly-daw-roundup-cubase-16-ableton-live-13-beta-fl-studio-2026-2-bitwig-studio-6-2-beta.htm): Ableton Live 13 public beta lists ARA 2, a Step Sequencer and Capture Automation; FL Studio 2026.2 raises mixer slots to 25 effects per track.
+
+## 2026-12-16 — Fender Studio Pro 8.1–8.2.2 (formerly PreSonus Studio One) and Harrison Mixbus 12
+
+### Fender Studio Pro 8.x (Fender) — first full entry (earlier trend line: Studio One renamed Fender Studio Pro 8)
+- Sources: Guitar World review by Phil Weller (Feb 5, 2026): https://www.guitarworld.com/gear/electric-guitars/fender-studio-one-pro-8-review · Sound On Sound review of 8.1 by Robin Vincent (Aug 2026): https://www.soundonsound.com/reviews/fender-studio-pro-8-1 · Fender newsroom, 8.2 (Oct 20, 2026): https://www.fender.com/newsroom/273556-fender-studio-pro-8-2-expands-mixing-and-creative-production-tools/ · Studio One & Fender Studio Pro User Forum, 8.2.2 release notes (Dec 8, 2026): https://studiooneforum.com/threads/fender-studio-pro-8-2-2-is-online.2942/
+- What it is: PreSonus Studio One Pro rebranded by Fender (owner of PreSonus since 2021) as Fender Studio Pro 8, with a cleaner look and workflow refresh, plus 39 guitar amps, 18 bass amps and 125 modelled pedals built in, and Studio Verb (Guitar World). Runs on Mac and Windows; 8.2 adds MIDI 2.0 on macOS and Linux.
+- What reviewers praise: "really easy to use," built-in plug-ins of "great quality," and audio-to-MIDI conversion (Guitar World). SOS calls the in-app Studio Assistant (natural-language help) "really rather brilliant" when asked specific questions, and the Moises stem separation "remarkable" (up to 20 instrument options vs four locally).
+- What reviewers complain about: no search inside the Mustang and Rumble amp sims, no customisable parameters on the Channel Overview, note extraction struggles with low registers (Guitar World). The Studio Assistant is beta, "occasionally utter[s] garbled nonsense," has no real link to your project (it insisted a track was at minus infinity when it wasn't), and is only for Studio Pro+ subscribers (SOS). SOS also notes AI in DAWs is "very much up for debate" in the creative industries.
+- 8.2 (Oct 20, 2026): Trim Automation (a separate volume layer over existing automation), Dim Solo (dims other channels by a set amount instead of muting), multiple Marker Tracks, guitar and piano stems, Vocal Tune Low Latency mode under 3 ms, replace a plug-in from a menu, Freeze that renders inserts while keeping volume and pan.
+- Stability signal: 8.2.2 (Dec 8, 2026) is a bug-fix release of about 20 fixes, including an FX send that stops processing after its FX channel is removed, plug-in settings resetting when copied between tracks, and MIDI Clock Start latency compensation failing.
+
+### Harrison Mixbus 12 (Harrison Audio) — follow-up to the 2026-12-06 Mixbus 11 entry
+- Source: Harrison forum, "Mixbus 12 Release is here!!!" (Nathan@Harrison, Jun 30, 2026; thread also lists later hotfixes up to 12.1.21): https://forum.harrisonconsoles.com/archive/index.php/thread-13183.html
+- Console-native look: a darker theme drawn from Harrison's 32 Classic console, with darker buses to separate tracks from buses; the backlight on needle-style meters is always on.
+- Channel strip: adds a DeNoiser and DeEsser taken from Harrison's MPC digital film console; Focus Channel sections can be collapsed per track or across all tracks.
+- Metering: the K-14 and stereo-correlation meters now stay visible whatever is selected on the strip (before, they disappeared when some elements were chosen).
+- Other: track templates and plug-in chains, 16 cue slots (up from 8) with clip recording, multi-region piano roll, and control-surface follow-selection (SSL UF8, Behringer X-Touch, Icon V1-M). On Windows, the splash screen now appears before audio/MIDI device scanning, because broken drivers could make startup take minutes and look like a hang.
+
+### Cross-DAW facts (observations, not advice)
+- Both entries put a fixed, console-style meter in permanent view (Mixbus 12's always-visible K-14 and correlation meters); compare crossroads Q20 (VU vs PPM).
+- AI help inside the DAW is spreading (Studio Pro's Studio Assistant, Maschine+ MCP control), and reviewers describe the same limits: no real awareness of the open project, and beta reliability.
+- "Dim solo" (turn others down, not off) is now a built-in mixer option in Studio Pro 8.2, a console monitor-section habit.
+
+## Trends — 2026-12-16 (dated sources opened today)
+- **Fender Studio Pro 8.2.2 (Dec 8, 2026)** (https://studiooneforum.com/threads/fender-studio-pro-8-2-2-is-online.2942/): bug-fix release; fixes FX-send, plug-in-copy and MIDI Clock latency-compensation bugs.
+- **Fender Studio Pro 8.2 (Oct 20, 2026)** (https://www.fender.com/newsroom/273556-fender-studio-pro-8-2-expands-mixing-and-creative-production-tools/): Vocal Tune low-latency mode under 3 ms for tracking, MIDI 2.0 on macOS and Linux (Windows pending), trim automation.
+- **Studio Pro 8.1 AI (SOS, Aug 2026)** (https://www.soundonsound.com/reviews/fender-studio-pro-8-1): a built-in AI help assistant (beta, subscribers only) and Moises stem separation, voice conversion and text-prompt stem generation.
+- **Maschine+ 2.4.0 (Dec 16, 2026)** (https://www.noiseharmony.com/post/today-in-gear-2026-12-16): Native Instruments' standalone groovebox gets experimental Linux VST loading, scripting, MCP control for AI agents and SSH root access.
+- **Excite Audio Dream FX Rack (Dec 16, 2026)** (same roundup): a 25-module effects rack that can host third-party effects so its modulators control them.
