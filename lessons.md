@@ -442,3 +442,28 @@ Next natural step: **console power supplies and star grounding** (why classic Ne
 - *Tape Op Message Board — Otari MTR-90 gapless punch-in timing at 15 vs. 30 ips*: https://messageboard.tapeop.com/viewtopic.php?t=30916
 - *Planning Your First Home Studio, Part 4 — Split and In-Line Monitoring* — Sound On Sound: https://www.soundonsound.com/techniques/planning-your-first-home-studio-part-4
 - *Mixing Console Signal Flow: Complete Pro Audio Technical Guide* — Patrice Cabarus (Apr 2026): https://mixingconsoleexpert.com/en/mixing-console-signal-flow-pro-explained/
+
+## 2026-12-22 — Lesson 21: Variable-mu tube compression (how remote-cutoff tubes and push-pull balance turn negative bias into smooth, thump-free gain control)
+
+**Here's what I learned today.**
+Across earlier lessons we covered four of the five classic analog compressor families: optical (LA-2A), VCA (SSL), diode-bridge (Neve 2254), and FET (1176LN). Today's deep dive completes the set with the oldest and most legendary tube topology: **variable-mu ("vari-mu") compression**, pioneered in broadcast limiters like the Altec 436B / EMI RS124 and perfected in Rein Narma's **Fairchild 660 and 670**.
+
+The name "variable-mu" is actually a famous engineering misnomer. Inside a special **remote-cutoff** tube (like the Fairchild's 6386 dual triode), the control grid isn't wound with evenly spaced wires — the spacing varies along the grid. When the sidechain pushes the control grid more negative, electrons shut off first in the tightly wound regions while still trickling through the wider gaps, so the tube doesn't slam shut abruptly. As the Finnish tube-compressor engineering reference (`tube.ghr.fi`) explains, the tube's amplification factor ($\mu$) barely changes at all — what actually drops smoothly is its **transconductance ($g_m$)**, which is how much plate current changes per volt of grid signal. Less $g_m$ means less gain. Because $g_m$ curves smoothly downward as the signal gets louder, a vari-mu compressor has a **built-in soft knee**: gentle 1:1–2:1 compression on small peaks that gradually tightens toward 20:1–30:1 on huge transients.
+
+The second piece of magic is why every serious vari-mu compressor is **balanced push-pull**. Think about what happens if you feed a fast, pulsing DC control voltage into a single tube's grid: that DC pulse comes right out the output as a loud low-frequency "thump." In a push-pull vari-mu stage, the audio goes into the two halves out of phase (one goes up while the other goes down), while the negative DC control voltage is fed **identically (in phase)** to both grids through the **center tap of the input transformer**. At the output transformer, the opposite audio halves add together cleanly, while the identical DC control-voltage pulses cancel each other out. That's why the Fairchild 670 manual could boast of "complete absence of audible thumps" even with a blazing 0.2 ms attack — achieved by driving four matched 6386 dual triodes in parallel per channel with a dedicated high-power control amplifier (20 tubes and 11 transformers total!). By contrast, simpler broadcast-derived units like the **Altec 436B** (modified by EMI at Abbey Road into the **RS124**) had fewer tubes, slower attack, and heavier harmonic grit, making them beloved character boxes for vocals and bass.
+
+**Here's why it matters for DAR1 and the Santoyi sound card.**
+If DAR1 ever models tube compression alongside Luis's LA-2A optical path (SF-1A), knowing the real physics keeps the DSP authentic instead of a generic waveshaper:
+1. **Gain reduction is a smooth nonlinear $g_m(V_{\text{bias}})$ curve**, so ratio rises organically with input drive — no artificial hard-knee switch needed.
+2. **Tube balance matters:** perfectly matched push-pull halves cancel control-voltage thump and even-order harmonics, while slight mismatch introduces subtle warmth and asymmetry.
+3. **Time constants define the role:** the Fairchild's ultra-fast 0.2–0.8 ms attack paired with a minimum 300 ms release (and dual program-dependent release curves up to 25 s on positions 5–6) explains why it "welds" vocals, horns, and keyboards into a cohesive block without pumping, yet can clamp down too hard on modern sub-heavy kick drums if pushed blindly on a mix bus.
+
+**Here's what you could dig into next.**
+- **ADC/DAC conversion, oversampling, and aliasing in nonlinear analog emulations:** how a digital sound card like DAR1 runs nonlinear models (tape saturation, transformers, tubes, vari-mu $g_m$ curves) without harsh digital foldback distortion.
+- **Magnetic tape calibration & alignment:** azimuth, zenith, wrap, fluxivity (nWb/m), and MRL reference tapes.
+
+**Sources opened today:**
+- Fairchild 670 Operation Manual & Technical Bulletin text (History of Recording): https://www.historyofrecording.com/fairchild670.html
+- Hannes Bieger, "Fairchild 660 & 670," Sound On Sound (May 2016): https://www.soundonsound.com/reviews/fairchild-660-670
+- Stefan Wyeth, "Altec RS124: The Beatles' Compressor," Gearnews (Sep 8, 2025): https://www.gearnews.com/altec-rs124-studio/
+- "Tube Compressors — Principle of Operation" (tube.ghr.fi, updated Jul 7, 2026): http://tube.ghr.fi/kompura/indexen.html
