@@ -519,3 +519,28 @@ Every stage of the Santoyi sound card—preamp makeup, EQ recovery, summing bus,
 - API Audio — *312 Mic Preamp* & *535-LA Line Amplifier*: https://apiaudio.com/product/312-mic-preamp/ and https://apiaudio.com/product/535-la-line-amplifier/
 - DIY Recording Equipment — *Mystery Project: The Basics of Vintage Neve Circuitry (Inside the BA283)* (Aug 2018): https://www.diyrecordingequipment.com/blogs/news/inside-the-neve-ba283
 - Rod Elliott (ESP) — *Opamp Selection* (Sep 2025): https://sound-au.com/articles/opamp-selection.htm
+
+## 2026-12-25 — Lesson 24: Spring reverb physics, transducer drive, and recovery circuits (why springs chirp, why current drive matters, and how AKG turned a spring tank into a $3,500 studio reverb)
+
+### Here's what I learned today
+A spring reverb tank is a miniature mechanical delay line made of coiled steel wire. At the input end, a tiny iron-core coil surrounds a magnetic bead attached to the spring; when electrical current flows through the coil, the magnetic field twists the bead and sends a **torsional (twisting) wave** down the spring. At the far end, an identical pickup coil converts those twists back into a tiny voltage, while reflections bounce back and forth along the spring to build a reverberant tail.
+
+Two physical quirks give spring reverb its unmistakable voice:
+1. **Frequency dispersion ("chirp"):** Low frequencies travel down the helical spring faster than high frequencies, and mechanical losses cause the response to roll off steeply above about 3 kHz (almost nothing survives past 5–7 kHz).
+2. **Inductive input + whisper-quiet output:** The drive coil is an **inductor**, so its impedance rises with frequency. An 8Ω Accutronics Type 4A tank needs 28 mA nominal at 1 kHz (0.2 Vrms) and up to **±100 mA peak** on loud transients—way more than an ordinary ±10 mA op-amp can deliver. If you drive it with a flat *voltage*, high frequencies get starved (natural low-pass filter); driving it with **constant current** (high output impedance, like a pentode or current-feedback op-amp) keeps the drive even across frequencies. Meanwhile, the pickup coil puts out only **3–15 mV RMS** (3.0 mV on 500Ω Type A, 6.5 mV on 2,250Ω Type B, 15 mV on 12 kΩ Type C), so the recovery amp must be low-noise and **band-limited (~200 Hz–6 kHz)** so it doesn't amplify hiss above the spring's reach.
+
+While Hammond/Accutronics Type 4 tanks (four counter-wound coupled springs, popularized in the 1961 Fender 6G15 standalone tube unit with Dwell/Tone/Mix) gave rock and surf their iconic lively splash, AKG proved springs could rival studio plates with the late-1960s **$3,500 AKG BX20**. AKG suspended twin **Torsion Transmission Line (TTL)** spring sets inside pendulum-isolated cylinders to kill floor rumble, and replaced crude mechanical damping with **electronic motional feedback**—sensing the spring's motion and feeding it back electrically to dial a smooth, dark, sproing-free, two-stage studio decay.
+
+### Here's why it matters
+For the **Santoyi Sound Card**, we've now completed the entire classic analog mechanical reverb triad: acoustic echo chambers (Lesson 13), steel/gold-foil plates (Lesson 15), and helical springs (Lesson 24). Knowing *why* a spring sounds the way it does—dispersive all-pass delay, inductive current-drive saturation on the input transducer ("Dwell"), band-limited 200 Hz–6 kHz recovery, and either lively Type 4 bounce or motional-feedback BX20 density—means DAR1 can emulate real physical behavior instead of slapping a cheesy static impulse response on a track.
+
+### Here's what you could dig into next
+- **Analog tape echo & BBD delay:** Roland RE-201 Space Echo (multi-head tape loop + built-in spring tank!) and Echoplex EP-3 JFET preamp/tape loop, vs. Bucket-Brigade Device (BBD) analog delay chips (MN3005/SAD1024) and their compander/clock-aliasing physics.
+
+### Sources opened today
+- Rod Elliott (Elliott Sound Products), *Care and Feeding of Spring Reverb Tanks* (updated March 2024): https://sound-au.com/articles/reverb.htm
+- Merlin Blencowe (The Valve Wizard), *Spring Reverb Drivers* (June 2024): https://valvewizard.co.uk/reverbdriver.html
+- Paul White (Sound On Sound), *Universal Audio AKG BX20 Review* (Nov 2015): https://www.soundonsound.com/reviews/universal-audio-akg-bx20
+- Universal Audio, *AKG BX20 Spring Reverb Manual* (June 2025): https://help.uaudio.com/hc/en-us/articles/28320595155988-AKG-BX20-Spring-Reverb-Manual
+- Accutronics Tank Specifications & Part Numbering: https://www.guitarrepair.com/accutronics%20spring%20reverb%20specifications.html
+- Doug Hoffman (EL34World), *Origin of the Fender 6G15 Standalone Reverb Unit*: https://el34world.com/Hoffman/revibe_origin.htm
