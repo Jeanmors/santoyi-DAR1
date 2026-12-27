@@ -544,3 +544,29 @@ For the **Santoyi Sound Card**, we've now completed the entire classic analog me
 - Universal Audio, *AKG BX20 Spring Reverb Manual* (June 2025): https://help.uaudio.com/hc/en-us/articles/28320595155988-AKG-BX20-Spring-Reverb-Manual
 - Accutronics Tank Specifications & Part Numbering: https://www.guitarrepair.com/accutronics%20spring%20reverb%20specifications.html
 - Doug Hoffman (EL34World), *Origin of the Fender 6G15 Standalone Reverb Unit*: https://el34world.com/Hoffman/revibe_origin.htm
+
+## 2026-12-26 — Lesson 25: Analog-to-digital conversion and clock jitter (the doorway every sound in DAR1 has to walk through)
+
+### Here's what I learned today
+Every sound Santoyi DAR records has to pass through a converter: a chip that measures the analog voltage thousands of times a second and writes each measurement down as a number. Two things decide how clean that doorway is.
+
+**1. The filter in front of the door (anti-aliasing).** A converter running at 44.1 kHz can only describe sounds up to half that rate, 22.05 kHz. Anything higher that sneaks in doesn't vanish; it "folds back" into the audible range as fake tones (aliasing). Older converters sampled at about the bare minimum rate, so they needed a very steep analog filter right below 22 kHz. Sony's designers on the PCM-3324 (1982) built theirs from nine stages, and engineers heard high instruments turn "sweeter" or quieter; Sony traced it to distortion inside the filter and fixed it by changing op-amps and their power, found only by listening, not by sine-wave tests. Modern **delta-sigma** converters sidestep this: they sample many times faster than needed (oversampling), then a digital "decimation" filter does the steep cut in math. TI notes the analog filter in front can then often be a single resistor-capacitor pole. Benchmark cites a digital filter that rejects everything from 24.4 kHz to 2.8 MHz by 117 dB while staying within 0.01 dB at 20.3 kHz, something no analog filter can match.
+
+**2. The clock that says "measure now" (jitter).** If the ticks of the sampling clock wobble by even trillionths of a second, each measurement is taken at slightly the wrong moment, which adds faint false tones (sidebands) around the music. Benchmark separates two kinds: **conversion-clock jitter** (at the chip itself), which is baked into the recording forever, and **interface jitter** (on the cable between boxes), which disappears once the numbers are stored, unless a D/A converter lets it leak into its own clock on playback. Benchmark's figures: their A/D held clock jitter around 9 picoseconds; 16 ps of jitter on a 10 kHz tone makes sidebands at about -129 dBFS; and if the converter's clock had been taken straight from the AES digital input, the anti-alias filter's rejection at 100 kHz would collapse from 117 dB to 28 dB. Their rule of thumb: jitter is only "totally inaudible" when its sidebands sit at least 23 dB under the converter's noise.
+
+History note: the 1978 3M digital multitrack couldn't buy a 16-bit converter, so it stacked a 12-bit and an 8-bit one; Sony built its own "counter-type" double-integral converter because standard successive-approximation chips smeared quiet sounds near zero volts.
+
+### Here's why it matters
+The PERFECT SANTOYI SOUND CARD can have the finest Neve-style preamp and Studer-style tape in the world, but if the converter's filter or clock is sloppy, the damage is permanent and sits under every track. This is the one stage where "golden" means *invisible*: a clean, steady clock kept apart from the cable clock, and filtering done mostly in math. It's also why DAR1's audio-interface support (desktop and web) should care about how a device clocks, not only how many inputs it has.
+
+### Here's what you could dig into next
+- **Dither and word length:** what happens to quiet sounds when 24-bit audio is cut to 16 bits, and why adding a whisper of noise makes it cleaner.
+- **Linear-phase vs. minimum-phase converter filters:** the "pre-ringing" debate in digital filters.
+- **Word clock in a multi-box studio:** why DASH's SDIF-2 kept the clock on its own wire, and how one master clock feeds many converters.
+
+### Sources opened today
+- John Siau and Allen H. Burdick, Benchmark Media Systems, *Jitter and its Effects* (2002): https://benchmarkmedia.com/blogs/application_notes/12142221-jitter-and-its-effects
+- John Siau, Benchmark Media Systems, *Jitter in A/D Converters* (updated Oct 3, 2014): https://benchmarkmedia.com/blogs/application_notes/14949557-jitter-in-a-d-converters
+- Ryan Andrews, Texas Instruments Precision Hub, *The delta-sigma advantage to anti-aliasing filters* (Oct 2, 2015): https://e2e.ti.com/blogs_/archives/b/precisionhub/posts/the-delta-sigma-advantage-to-anti-aliasing-filters
+- Sony Corporation, *Sony's Professional Audio Story, Chapter 3 (PCM-3324 / PCM-3348)*: https://www.sony.net/Products/proaudio/en/story/story03.html
+- Mix, *1978 3M Digital Audio Mastering System* (Sept 2007): https://www.mixonline.com/technology/1978-3m-digital-audio-mastering-system-377974
