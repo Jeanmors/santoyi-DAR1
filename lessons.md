@@ -570,3 +570,27 @@ The PERFECT SANTOYI SOUND CARD can have the finest Neve-style preamp and Studer-
 - Ryan Andrews, Texas Instruments Precision Hub, *The delta-sigma advantage to anti-aliasing filters* (Oct 2, 2015): https://e2e.ti.com/blogs_/archives/b/precisionhub/posts/the-delta-sigma-advantage-to-anti-aliasing-filters
 - Sony Corporation, *Sony's Professional Audio Story, Chapter 3 (PCM-3324 / PCM-3348)*: https://www.sony.net/Products/proaudio/en/story/story03.html
 - Mix, *1978 3M Digital Audio Mastering System* (Sept 2007): https://www.mixonline.com/technology/1978-3m-digital-audio-mastering-system-377974
+
+## 2026-12-27 — Lesson 26: Bucket-brigade (BBD) analog delay (how a chain of tiny capacitors makes an echo, and why the repeats get darker)
+
+**Here's what I learned today.**
+A bucket-brigade device is a chip full of tiny capacitors in a row, like people in a line passing buckets of water. A clock ticks, and on every tick each capacitor hands its little charge to the next one. Your sound goes in one end as a stream of "snapshots," and comes out the other end a moment later. Philips researchers F. Sangster and K. Teer filed the basic patent in 1967 (granted 1970), and Panasonic's MN3000-series chips later became the standard parts.
+
+The delay time is simple math: number of stages divided by twice the clock speed. A 4,096-stage MN3005 gives about 20 to 205 ms depending on the clock; turn the "time" knob and you're really just speeding up or slowing down the clock. Inside, the chip runs two parallel lines of buckets that take turns (a "tick" and a "tock"), because a stage can't hand off and receive at the same moment.
+
+Here's the catch: a BBD is analog voltage but chopped-up time. That means it has the same aliasing problem as yesterday's converters (Lesson 25). Long delays need a slow clock, and a slow clock means a low ceiling on the highest note it can carry, so designers put steep low-pass filters before and after the chip. Tonalux reports early designs rolled off around 3 kHz at 30 to 36 dB per octave. Every trip through the feedback loop goes through those filters again, so each repeat is darker than the last. Much of the famous BBD "warmth" is that mandatory filtering, not magic in the chip.
+
+Two more fingerprints: the clock leaks a little into the audio (clock noise), which designers fought with filters and careful layout; and the chip is hissy, so designs like the Boss DM-2 (1981) wrapped it in an NE570 compander (squeeze the level up going in, un-squeeze coming out), the same trick dbx used on tape (Lesson 11). That compander adds its own slight breathing. Wiggle the clock with a slow oscillator and the delay time wobbles, which gives you chorus and vibrato: that's the Boss CE-1 and the Roland Juno-60 chorus.
+
+**Why it matters for DAR1.**
+Tape echo (the RE-201, Lesson 5) and BBD echo darken their repeats for different physical reasons: tape by head gap and wow, BBD by sampling filters, clock leakage and the compander. Tonalux notes that a convincing emulation has to model the chain stage by stage (Strymon spends a full DSP chip on it), and that plug-ins which skip the compander sound cleaner than the real hardware. So a truly authentic Santoyi analog delay needs all four parts: the sampling filters, the clock noise, the compander, and the per-repeat darkening.
+
+**What you could dig into next.**
+The Panasonic MN3005 versus MN3205 story (quieter versus slightly lower distortion); how the Deluxe Memory Man's long-delay versions chained several chips in series; and the Roland Dimension D, which Tonalux says became a studio standard by using the BBD's limits gently instead of fighting them.
+
+Sources (opened today):
+- Tonalux, *BBD Delay: How a Chain of Capacitors Became the Sound of Shoegaze* (Sep 18, 2026): https://tonalux.org/blog/bbd-delay-analog-bucket-brigade-clock-noise
+- EffDub Audio, *How BBDs Work in Analog Delay Pedals* (Mar 7, 2023): https://effdubaudio.com/how-bbds-work/
+- Premier Guitar, *Behind the Bucket Brigade*: https://www.premierguitar.com/gear/behind-the-bucket-brigade
+- Chris Gill, Guitar World, *The EHX Deluxe Memory Man transformed guitar tone* (Oct 31, 2026): https://www.guitarworld.com/gear/guitar-pedals/ehx-deluxe-memory-man
+- Note on a source conflict: Tonalux says the original Deluxe Memory Man used Reticon SAD1024A chips and was later redesigned around four MN3008s, while Guitar World says the 1996–2007 reissue "used the same pair of Matsushita MN3005 BBD chips as the earlier version." Both are recorded as stated; not resolved today.
