@@ -594,3 +594,29 @@ Sources (opened today):
 - Premier Guitar, *Behind the Bucket Brigade*: https://www.premierguitar.com/gear/behind-the-bucket-brigade
 - Chris Gill, Guitar World, *The EHX Deluxe Memory Man transformed guitar tone* (Oct 31, 2026): https://www.guitarworld.com/gear/guitar-pedals/ehx-deluxe-memory-man
 - Note on a source conflict: Tonalux says the original Deluxe Memory Man used Reticon SAD1024A chips and was later redesigned around four MN3008s, while Guitar World says the 1996–2007 reissue "used the same pair of Matsushita MN3005 BBD chips as the earlier version." Both are recorded as stated; not resolved today.
+
+## 2026-12-28 — Lesson 27: Tape-machine alignment and reference fluxivity (what "0 VU" actually means on tape, and how engineers lined a machine up)
+
+**What I learned today.**
+A tape machine's meter doesn't measure the tape directly. Someone has to tell the machine "this much magnetism on the tape = 0 VU." That magnetism is measured as *flux* per width of track, in nanowebers per meter (nWb/m). In 1969 Ampex's Jay McKnight showed how to measure it accurately (better than 3%) with a specially built head, and found the classic **Ampex Operating Level** was 185 nWb/m. Everything after that is counted up from it: 250 nWb/m is roughly "+3," 355 nWb/m roughly "+6" (my math: 20·log10(250/185) ≈ 2.6 dB and 20·log10(355/185) ≈ 5.7 dB). Hotter tapes (like 456) let studios set 0 VU higher, so more signal sits above the hiss.
+
+To line a machine up, engineers used a **calibration tape** (MRL's are the reference): tones recorded at a known flux. The order matters:
+1. **Check first, adjust second.** Play the tape and look. MRL warns that a wrong azimuth or level can be a *mechanical* problem, and electronics can't fix mechanics.
+2. **Playback side first.** Set the playback gain so the reference tone reads where it should, set the head **azimuth** (the head's tilt; MRL holds its own tapes to ±1 minute of arc), then the high-frequency EQ. On a Studer A80 you do this for both the Repro head and the Sync (record-head playback) path.
+3. **Then the record side, matched to playback.** On blank tape: set **bias** (find the 10 kHz peak, then "overbias" past it until it drops 1.5 dB at 30 ips or 3 dB at 15 ips for 456-class tape), then record level at 1 kHz, record HF EQ at 10 kHz, and low end at 100 Hz.
+4. **Final low end by record-and-play,** not off the calibration tape, because full-width test tapes read on narrow multitrack heads cause a small bass error called *fringing*.
+
+One surprise: MRL says there's **no published engineering standard** for which reference level to pick. Manufacturers, tape makers and studios each gave their own advice, so "+3" or "+6" was a studio's choice, not a law.
+
+**Why it matters for DAR1.**
+The one Santoyi default tape sound (Q8) leans on a 456-class, "+6"-style character in the knowledge base. Alignment is what makes that real: the operating level decides how hard 0 VU hits the tape (saturation versus hiss), and the overbias amount trades top end for lower distortion. Azimuth error is also the physical way a tired machine loses its highs and smears stereo, which ties into Luis's note that DAR1's movement comes from head wear over time.
+
+**What you could dig into next.**
+How azimuth error turns into phase between edge tracks (MRL gives tables by tape width, speed and frequency); why tape makers published different overbias numbers for each formula; and how Dolby's level tone (185 nWb/m) tied noise reduction to this same reference (Q19 is still waiting on that one).
+
+Sources (opened today):
+- MRL, *Multifrequency Reproducer Calibration Tapes for Open-Reel Applications* (Pub. 101, 2023): https://cdn.shopify.com/s/files/1/0720/0627/1232/files/pub1012023.pdf?v=1763057076
+- MRL, *Choosing and Using MRL Calibration Tapes*: https://mrltapes.com/choo&u.pdf
+- J. G. McKnight, *Tape Flux Measurement Theory and Verification* (AES, 1969): https://cdn.shopify.com/s/files/1/0720/0627/1232/files/mcknight_tape-flux-measurement-theory.pdf?v=1763070356
+- Recording Central, *Studer A80 Multi-track Alignment*: https://recordingcentral.com/studer_a80.html
+- AES, *John G. "Jay" McKnight, 1931–2022*: https://aes.org/in-memoriam/john-g-jay-mcknight-1931-2022/
