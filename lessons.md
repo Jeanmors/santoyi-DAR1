@@ -620,3 +620,26 @@ Sources (opened today):
 - J. G. McKnight, *Tape Flux Measurement Theory and Verification* (AES, 1969): https://cdn.shopify.com/s/files/1/0720/0627/1232/files/mcknight_tape-flux-measurement-theory.pdf?v=1763070356
 - Recording Central, *Studer A80 Multi-track Alignment*: https://recordingcentral.com/studer_a80.html
 - AES, *John G. "Jay" McKnight, 1931–2022*: https://aes.org/in-memoriam/john-g-jay-mcknight-1931-2022/
+
+## 2026-12-29 — Lesson 28: Audio power supplies (how wall power becomes clean, steady DC, and why a tube rectifier makes an amp "sag")
+
+**What I learned today.**
+Every stage of a sound card (preamp, summing amp, compressor, output driver) runs on DC, and that DC starts as wall AC. The classic "linear" supply has four parts: a transformer steps the voltage down, a rectifier (diodes, or a rectifier tube in old gear) flips the AC so it only pushes one way, a big reservoir capacitor stores charge and smooths it, and in quiet gear a regulator holds the voltage steady.
+
+Rod Elliott (ESP) makes a surprising point: the "linear" supply isn't linear at all. The capacitor only gets refilled in short, sharp pulses at the very top of each AC wave, when the AC rises above what the capacitor already holds. Those pulses are electrically noisy, so mains wiring has to stay away from audio wiring, and the ground has to be taken from the capacitors' center point, never from the transformer's center tap, or diode switching noise gets into the ground. Transformers also "sag" by nature: his example transformer rated 30 V reads about 33.5 V with no load, and the DC drops from 46 V to 38 V at full load (worse than 17% regulation). What's left over as a small wobble on the DC is called ripple, and ripple is where hum comes from.
+
+For op-amp preamps, ESP's preamp supply project (P05, Rev D) adds adjustable regulators to make clean ±15 V, because they have lower noise, plus a "loss of AC" detector that drives a muting relay so the gear doesn't thump the speakers when switched off.
+
+Tube gear adds a twist. The Valve Wizard models the whole transformer as one "source resistance" (secondary winding plus the primary's resistance reflected through the turns ratio) and the amp as a "load resistance" (DC voltage divided by current), with the reservoir capacitor as the point where pulsed current becomes smooth current. A class-A stage draws about the same current all the time, so its supply sees a steady load. A class-AB stage pulls more when driven hard, so the voltage sags under sustained overdrive. Amperatubes puts numbers on rectifier choice: sag = load current × the rectifier's internal resistance. A 5Y3 tube rectifier has about 200 Ω inside it and drops about 60 V (max 125 mA), while a silicon diode has about 0.5 Ω and drops about 1.4 V. So a tube rectifier lets the supply dip on loud hits, which acts like a soft built-in compressor, "the sag that guitarists prize for dynamic feel." A silicon supply stays stiff. Putting a choke (an inductor) after the first capacitor cuts ripple a lot more: in their worked example, 7.1 V of ripple drops to 0.03 V.
+
+**Why it matters for DAR1.**
+The Santoyi sound card follows Neve 1073-style class-A preamps and Neve 80-series class-A summing (Q12 and Q15). Class-A stages draw steady current, so the supply's main job there is silence: low ripple and clean grounding, not character. The tube stages (the LA-2A-style make-up in the SF-1A, and Ampex/UA-style tube electronics in the map) are where supply "feel" can be part of the sound. A tube-rectified supply that sags on loud hits is real, measurable behavior an emulation can model. Whether to model it is today's new crossroads question (Q32) in the queue.
+
+**What you could dig into next.**
+How capacitance multipliers clean ripple without a full regulator; how power-supply rejection (PSRR) decides how much supply hum reaches the audio; and how the Neve, API and Studer power supplies were actually laid out (separate rails per section, star grounding).
+
+Sources (opened today):
+- Rod Elliott (ESP), *Linear Power Supply Design* (2001, updated May 2021): https://sound-au.com/power-supplies.htm
+- Rod Elliott (ESP), *Power Supply for Preamplifiers* (Project 05, Rev D, 2007): https://sound-au.com/project05d.htm
+- The Valve Wizard, *Graphical Power Supply Design*: https://www.valvewizard.co.uk/psu.html
+- Amperatubes, *Power Supply & Rectification*: https://amperatubes.com/learn/power-supplies/
