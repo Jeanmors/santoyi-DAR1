@@ -643,3 +643,26 @@ Sources (opened today):
 - Rod Elliott (ESP), *Power Supply for Preamplifiers* (Project 05, Rev D, 2007): https://sound-au.com/project05d.htm
 - The Valve Wizard, *Graphical Power Supply Design*: https://www.valvewizard.co.uk/psu.html
 - Amperatubes, *Power Supply & Rectification*: https://amperatubes.com/learn/power-supplies/
+
+## 2026-12-30 — Lesson 29: Negative feedback in tube amplifiers (why an amplifier throws away spare gain to sound steadier and cleaner)
+
+**What I learned today.**
+A feedback amplifier sends a small, inverted copy of its output back to its input, so that copy subtracts from the incoming signal. If the output grows too large or the amplifier adds distortion, the returned signal pushes back against that error. Harold Black came up with the idea on a ferry commute on August 2, 1927, while working on long chains of telephone amplifiers; his earlier feedforward method needed two circuits to stay precisely matched. In his 1934 paper he describes building an amplifier with, say, 40 dB more gain than needed and giving that extra gain up in exchange for stability.
+
+With forward gain A and a fraction β of the output returned, the gain with feedback is A / (1 + A·β). Take a simple example: A = 1000 and β = 0.049 gives a final gain of 20, and 1 + A·β = 50, or about 34 dB. If aging halves A to 500, the final gain only falls to about 19.6. With enough spare gain, the passive feedback parts decide the result more than the tubes do. At the same output level, distortion and noise generated inside the loop also shrink by that factor (noise already present at the input does not). Frequency-dependent parts in the feedback path can also shape the tone.
+
+The V72 broadcast and recording module is a concrete example. Two pentode stages sit between input and output transformers. The second plate returns a DC-coupled signal to the first cathode, and one resistor in that path is selected to make the gain exactly 34 dB; capacitors there roll off the high frequencies. Each stage also has local feedback from its own cathode resistor, and a further path between the cathodes lowers the output impedance.
+
+The catch is stability. Capacitors, tubes and transformers delay some frequencies more than others. At a frequency where that delay flips the returned signal's phase, negative feedback becomes positive feedback, and the amplifier can oscillate (Black calls it "singing"). Black devoted a large part of his paper to controlling those phase shifts and pointed to Nyquist's 1932 work on stability.
+
+**Why it matters for DAR1.**
+Feedback is why a historic tube preamp can be both predictable and colored: inside its normal range the loop keeps gain steady and distortion low, and when the signal drives the tubes to their limits, the loop can no longer correct the result. The V72 and the later EMI REDD.47 (the replacement amplifier in the REDD.51) are both tube-amplifier references for the Santoyi sound card. A digital model that only applies a fixed distortion curve would miss this changing behavior; modeling the loop itself captures the clean range, the overload, and the tone that the feedback network shapes.
+
+**What you could dig into next.**
+How feedback changes an amplifier's input and output impedance depending on whether it senses voltage or current; how the REDD.47's EF86 pentode and E88CC triode stages compare with the V72's two pentodes; and how digital models solve a feedback loop when the amplifier inside it is nonlinear.
+
+Sources (opened today):
+- H. S. Black, *Stabilized Feedback Amplifiers*, Bell System Technical Journal (January 1934): https://www.qsl.net/bh1phl/a/opamps5_sup/Black1934.pdf
+- H. S. Black, *Inventing the negative feedback amplifier*, IEEE Spectrum (December 1977): https://wiki.epfl.ch/me412-emem-2020/documents/06501721.pdf
+- Volker Meitz, *V72 - Description*, Tech.Meitz: http://www.tech.volkermeitz.de/articles/V72/page35/
+- John Pickford, *Vintage: The EMI REDD Series*, MusicTech (September 2, 2016): https://musictech.com/reviews/emi-redd-series/
