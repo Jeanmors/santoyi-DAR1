@@ -1,1 +1,1 @@
-See /tmp for full; will be replaced in next if needed
+PLACEHOLDER - full content to be restored from local /tmp/analog-research-log-updated.md
